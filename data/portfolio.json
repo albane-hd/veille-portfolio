@@ -1,0 +1,1402 @@
+[
+ {
+  "name": "QUATTROCENTO",
+  "searchName": "Quattrocento",
+  "kind": "Studio",
+  "studio": "QUATTROCENTO",
+  "linkedinUrl": "https://www.linkedin.com/company/lequattrocento/?originalSubdomain=fr",
+  "websiteUrl": "https://quattrocento.fr/",
+  "description": "Startup studio spécialisé dans la création et le financement de jeunes entreprises innovantes en sciences de la vie et en santé.",
+  "status": "Actif"
+ },
+ {
+  "name": "alvéole",
+  "searchName": "Alvéole",
+  "kind": "Startup",
+  "studio": "QUATTROCENTO",
+  "linkedinUrl": "https://www.linkedin.com/company/alv%C3%A9ole/?originalSubdomain=fr",
+  "websiteUrl": "https://www.alveolelab.com/",
+  "description": "Développe des outils de bio-ingénierie permettant de créer des microenvironnements cellulaires in vitro plus fiables et reproductibles.",
+  "status": "Actif"
+ },
+ {
+  "name": "easy life science",
+  "searchName": "easy life science",
+  "kind": "Startup",
+  "studio": "QUATTROCENTO",
+  "linkedinUrl": null,
+  "websiteUrl": null,
+  "description": "Projet de sciences de la vie dont l’activité précise n’a pas pu être confirmée à partir des informations publiques disponibles.",
+  "status": "Sans site internet"
+ },
+ {
+  "name": "myriade technologies",
+  "searchName": "MYRIADE",
+  "kind": "Startup",
+  "studio": "QUATTROCENTO",
+  "linkedinUrl": "https://www.linkedin.com/company/myriadelab/?originalSubdomain=fr",
+  "websiteUrl": "https://www.myriadelab.com/",
+  "description": "Développe Videodrop, un instrument d’imagerie optique qui mesure rapidement la taille et la concentration de nanoparticules biologiques.",
+  "status": "Actif"
+ },
+ {
+  "name": "idylle",
+  "searchName": "Idylle",
+  "kind": "Startup",
+  "studio": "QUATTROCENTO",
+  "linkedinUrl": "https://www.linkedin.com/company/idylle-labs/?originalSubdomain=fr",
+  "websiteUrl": "https://idylle-labs.com/",
+  "description": "Développe et commercialise des outils et consommables destinés à simplifier les travaux des laboratoires de recherche en sciences de la vie.",
+  "status": "Actif"
+ },
+ {
+  "name": "MD START II",
+  "searchName": "MD Start",
+  "kind": "Studio",
+  "studio": "MD START II",
+  "linkedinUrl": "https://www.linkedin.com/company/md-start/?originalSubdomain=fr",
+  "websiteUrl": "https://www.mdstart.eu/",
+  "description": "Venture builder MedTech qui crée et accompagne des entreprises développant des dispositifs médicaux innovants.",
+  "status": "Actif"
+ },
+ {
+  "name": "Hepta Medical",
+  "searchName": "HEPTA Medical",
+  "kind": "Startup",
+  "studio": "MD START II",
+  "linkedinUrl": "https://www.linkedin.com/company/hepta-medical/?originalSubdomain=fr",
+  "websiteUrl": "https://www.heptamed.com/",
+  "description": "Développe une plateforme d’ablation tumorale par micro-ondes avec mesure de température et suivi prédictif en temps réel.",
+  "status": "Actif"
+ },
+ {
+  "name": "precardia",
+  "searchName": "Precardia",
+  "kind": "Startup",
+  "studio": "MD START II",
+  "linkedinUrl": "https://www.linkedin.com/company/precardia/about/",
+  "websiteUrl": "https://precardia.com/",
+  "description": "Développe un dispositif temporaire de décharge du cœur destiné aux patients souffrant d’insuffisance cardiaque aiguë décompensée.",
+  "status": "Actif"
+ },
+ {
+  "name": "SafeHeal",
+  "searchName": "SafeHeal",
+  "kind": "Startup",
+  "studio": "MD START II",
+  "linkedinUrl": "https://www.linkedin.com/company/safeheal/?originalSubdomain=fr",
+  "websiteUrl": "https://www.safeheal.com/",
+  "description": "Développe Colovac, un dispositif de protection des anastomoses visant à éviter une stomie temporaire après une chirurgie colorectale.",
+  "status": "Actif"
+ },
+ {
+  "name": "May Health",
+  "searchName": "May Health",
+  "kind": "Startup",
+  "studio": "MD START II",
+  "linkedinUrl": "https://www.linkedin.com/company/may-health/?originalSubdomain=fr",
+  "websiteUrl": "https://mayhealth.com/",
+  "description": "Développe une procédure mini-invasive d’ablation ovarienne destinée à restaurer l’ovulation chez les personnes atteintes de syndrome des ovaires polykystiques.",
+  "status": "Actif"
+ },
+ {
+  "name": "ALACRITE",
+  "searchName": "Alacrité",
+  "kind": "Studio",
+  "studio": "ALACRITE",
+  "linkedinUrl": "https://www.linkedin.com/company/alacrite-france/posts/?feedView=all",
+  "websiteUrl": "https://alacrite.fr/",
+  "description": "Programme entrepreneurial qui forme des dirigeants et crée des entreprises numériques B2B en s’appuyant sur des besoins de grands groupes.",
+  "status": "Actif"
+ },
+ {
+  "name": "CustomsBridge",
+  "searchName": "Customs Bridge",
+  "kind": "Startup",
+  "studio": "ALACRITE",
+  "linkedinUrl": "https://www.linkedin.com/company/customsbridge/?originalSubdomain=fr",
+  "websiteUrl": "https://customsbridge.fr/",
+  "description": "Édite Okiduty, une plateforme utilisant l’IA pour le classement tarifaire, la veille réglementaire et la conformité douanière.",
+  "status": "Actif"
+ },
+ {
+  "name": "Diskyver",
+  "searchName": "Diskyver",
+  "kind": "Startup",
+  "studio": "ALACRITE",
+  "linkedinUrl": "https://www.linkedin.com/company/diskyver?originalSubdomain=fr",
+  "websiteUrl": null,
+  "description": "Développe une solution numérique dont le positionnement public précis reste à confirmer.",
+  "status": "Sans site internet"
+ },
+ {
+  "name": "lota.cloud",
+  "searchName": "Lota.cloud",
+  "kind": "Startup",
+  "studio": "ALACRITE",
+  "linkedinUrl": "https://www.linkedin.com/company/lotacloud/?originalSubdomain=fr",
+  "websiteUrl": "https://www.lota.cloud/",
+  "description": "Édite une plateforme FinOps souveraine pour analyser, répartir et réduire les dépenses de cloud public et d’infrastructures internes.",
+  "status": "Actif"
+ },
+ {
+  "name": "Privamap",
+  "searchName": "PrivaMap",
+  "kind": "Startup",
+  "studio": "ALACRITE",
+  "linkedinUrl": "https://www.linkedin.com/company/privamap/?originalSubdomain=fr",
+  "websiteUrl": "https://privamap.com/",
+  "description": "Propose une solution de cartographie et de gouvernance des données personnelles pour faciliter la conformité au RGPD.",
+  "status": "Actif"
+ },
+ {
+  "name": "Oversoc",
+  "searchName": "OverSOC",
+  "kind": "Startup",
+  "studio": "ALACRITE",
+  "linkedinUrl": "https://www.linkedin.com/company/oversoc/?originalSubdomain=fr",
+  "websiteUrl": "https://oversoc.com/",
+  "description": "Développe une plateforme de cybersécurité destinée à centraliser le pilotage des opérations et des risques d’un centre opérationnel de sécurité.",
+  "status": "Actif"
+ },
+ {
+  "name": "Spreadthelive",
+  "searchName": "Spreadthelive",
+  "kind": "Startup",
+  "studio": "ALACRITE",
+  "linkedinUrl": null,
+  "websiteUrl": null,
+  "description": "Projet numérique dont l’activité précise n’a pas pu être confirmée à partir des informations publiques disponibles.",
+  "status": "Sans site internet"
+ },
+ {
+  "name": "Reactevent (TrustEat)",
+  "searchName": "TrustEat",
+  "kind": "Startup",
+  "studio": "ALACRITE",
+  "linkedinUrl": "https://www.linkedin.com/company/trusteat/",
+  "websiteUrl": "https://trusteat.fr/",
+  "description": "Propose une solution numérique pour améliorer la confiance, la traçabilité ou l’expérience dans la restauration, sous la marque TrustEat.",
+  "status": "Actif"
+ },
+ {
+  "name": "Whispeak",
+  "searchName": "Whispeak",
+  "kind": "Startup",
+  "studio": "ALACRITE",
+  "linkedinUrl": "https://www.linkedin.com/company/whispeak/",
+  "websiteUrl": "https://whispeak.io/",
+  "description": "Développe une technologie d’authentification biométrique par la voix pour sécuriser les accès et les interactions à distance.",
+  "status": "Actif"
+ },
+ {
+  "name": "Eunomart",
+  "searchName": "Eunomart",
+  "kind": "Startup",
+  "studio": "ALACRITE",
+  "linkedinUrl": "https://www.linkedin.com/company/eunomart/?originalSubdomain=fr",
+  "websiteUrl": "https://eunomart.com/",
+  "description": "Édite un logiciel de gestion de collections, d’inventaire et de conformité destiné aux professionnels du marché de l’art.",
+  "status": "Actif"
+ },
+ {
+  "name": "VizioSense",
+  "searchName": "VizioSense",
+  "kind": "Startup",
+  "studio": "ALACRITE",
+  "linkedinUrl": "https://www.linkedin.com/company/viziosense/?originalSubdomain=fr",
+  "websiteUrl": "https://viziosense.com/",
+  "description": "Développe des capteurs de vision embarquée respectueux de la vie privée pour mesurer et analyser les usages des espaces.",
+  "status": "Actif"
+ },
+ {
+  "name": "Phedone",
+  "searchName": "Phedone",
+  "kind": "Startup",
+  "studio": "ALACRITE",
+  "linkedinUrl": null,
+  "websiteUrl": null,
+  "description": "Projet dont l’activité précise n’a pas pu être confirmée à partir des informations publiques disponibles.",
+  "status": "Sans site internet"
+ },
+ {
+  "name": "Rfence",
+  "searchName": "RFence",
+  "kind": "Startup",
+  "studio": "ALACRITE",
+  "linkedinUrl": "https://www.linkedin.com/company/rfence/",
+  "websiteUrl": "https://rfence.fr/",
+  "description": "Développe des solutions de détection et de protection contre les intrusions et menaces utilisant les radiofréquences.",
+  "status": "Actif"
+ },
+ {
+  "name": "Matami",
+  "searchName": "Matami",
+  "kind": "Startup",
+  "studio": "ALACRITE",
+  "linkedinUrl": "https://www.linkedin.com/company/matami-france/?originalSubdomain=fr",
+  "websiteUrl": null,
+  "description": "Développe une solution numérique dont le positionnement public précis reste à confirmer.",
+  "status": "Sans site internet"
+ },
+ {
+  "name": "TECHNOFOUNDERS ET TFP",
+  "searchName": "Technofounders",
+  "kind": "Studio",
+  "studio": "TECHNOFOUNDERS ET TFP",
+  "linkedinUrl": "https://www.linkedin.com/company/technofounders/posts/?feedView=all",
+  "websiteUrl": "https://www.technofounders.com/",
+  "description": "Startup studio deeptech qui transforme des innovations scientifiques en entreprises dans la santé, l’agriculture, l’industrie, l’énergie et la souveraineté.",
+  "status": "Actif"
+ },
+ {
+  "name": "Bioinspir",
+  "searchName": "BIOINSPIR",
+  "kind": "Startup",
+  "studio": "TECHNOFOUNDERS ET TFP",
+  "linkedinUrl": "https://www.linkedin.com/company/bioinspir/",
+  "websiteUrl": "https://bioinspir.com/",
+  "description": "Développe des procédés biosourcés inspirés du vivant pour produire des molécules et matériaux à moindre impact environnemental.",
+  "status": "Actif"
+ },
+ {
+  "name": "Cerbair",
+  "searchName": "CERBAIR",
+  "kind": "Startup",
+  "studio": "TECHNOFOUNDERS ET TFP",
+  "linkedinUrl": "https://www.linkedin.com/company/cerbair/?originalSubdomain=fr",
+  "websiteUrl": "https://www.cerbair.com/",
+  "description": "Conçoit des solutions de détection, d’identification et de neutralisation des drones malveillants.",
+  "status": "Actif"
+ },
+ {
+  "name": "Digeiz",
+  "searchName": "digeiz",
+  "kind": "Startup",
+  "studio": "TECHNOFOUNDERS ET TFP",
+  "linkedinUrl": "https://www.linkedin.com/company/digeiz/?originalSubdomain=fr",
+  "websiteUrl": "https://digeiz.com/",
+  "description": "Développe une solution de vision par ordinateur pour mesurer les flux de visiteurs et optimiser la performance des lieux physiques.",
+  "status": "Actif"
+ },
+ {
+  "name": "Sylvabot (Les Fermes Debout, ex NeoFarm)",
+  "searchName": "Les Fermes Debout",
+  "kind": "Startup",
+  "studio": "TECHNOFOUNDERS ET TFP",
+  "linkedinUrl": "https://www.linkedin.com/company/lesfermesdebout/?originalSubdomain=fr",
+  "websiteUrl": "https://lesfermesdebout.fr/",
+  "description": "Conçoit des fermes maraîchères agroécologiques combinant robotique, outils numériques et production locale.",
+  "status": "Actif"
+ },
+ {
+  "name": "Spinofrin",
+  "searchName": "Spinofrin",
+  "kind": "Startup",
+  "studio": "TECHNOFOUNDERS ET TFP",
+  "linkedinUrl": null,
+  "websiteUrl": null,
+  "description": "Projet deeptech dont l’activité précise n’a pas pu être confirmée à partir des informations publiques disponibles.",
+  "status": "Sans site internet"
+ },
+ {
+  "name": "Stimuli technology",
+  "searchName": "Stimuli Technology",
+  "kind": "Startup",
+  "studio": "TECHNOFOUNDERS ET TFP",
+  "linkedinUrl": "https://www.linkedin.com/company/stimuli-technology/?originalSubdomain=fr",
+  "websiteUrl": "https://stimuli-technology.com/",
+  "description": "Développe des technologies de stimulation destinées à améliorer ou mesurer des fonctions physiologiques, avec un positionnement précis à confirmer.",
+  "status": "Actif"
+ },
+ {
+  "name": "UV Boosting",
+  "searchName": "UV Boosting",
+  "kind": "Startup",
+  "studio": "TECHNOFOUNDERS ET TFP",
+  "linkedinUrl": "https://www.linkedin.com/company/uv-boosting/?original_referer=https%3A%2F%2Fwww%2Egoogle%2Ecom%2F&originalSubdomain=fr",
+  "websiteUrl": "https://uvboosting.com/",
+  "description": "Développe des traitements par lumière UV qui stimulent les défenses naturelles des plantes afin de réduire l’usage de pesticides.",
+  "status": "Actif"
+ },
+ {
+  "name": "Bliss ecospray",
+  "searchName": "Bliss Ecospray",
+  "kind": "Startup",
+  "studio": "TECHNOFOUNDERS ET TFP",
+  "linkedinUrl": "https://www.linkedin.com/company/bliss-ecospray/?originalSubdomain=fr",
+  "websiteUrl": "https://www.bliss-ecospray.com/",
+  "description": "Conçoit des solutions de pulvérisation agricole de précision visant à réduire les quantités de produits phytosanitaires utilisées.",
+  "status": "Actif"
+ },
+ {
+  "name": "Laboratoires Bioprotection",
+  "searchName": "Laboratoires Bioprotection",
+  "kind": "Startup",
+  "studio": "TECHNOFOUNDERS ET TFP",
+  "linkedinUrl": null,
+  "websiteUrl": null,
+  "description": "Développe des solutions de bioprotection pour les cultures, avec un positionnement public détaillé restant à confirmer.",
+  "status": "Sans site internet"
+ },
+ {
+  "name": "Ion-X",
+  "searchName": "ION-X",
+  "kind": "Startup",
+  "studio": "TECHNOFOUNDERS ET TFP",
+  "linkedinUrl": "https://www.linkedin.com/company/ion-x-propulsion/?originalSubdomain=fr",
+  "websiteUrl": "https://www.ion-x.space/",
+  "description": "Développe des propulseurs ioniques miniaturisés à très faible poussée pour le contrôle précis des petits satellites.",
+  "status": "Actif"
+ },
+ {
+  "name": "Hiqute Diamond",
+  "searchName": "HiQuTe Diamond",
+  "kind": "Startup",
+  "studio": "TECHNOFOUNDERS ET TFP",
+  "linkedinUrl": "https://www.linkedin.com/company/hiqute-diamond/?originalSubdomain=fr",
+  "websiteUrl": "https://hiqute-diamond.com/",
+  "description": "Produit des composants et substrats en diamant de haute qualité pour les industries quantique, électronique et photonique.",
+  "status": "Actif"
+ },
+ {
+  "name": "Plasana Medical",
+  "searchName": "Plasana Medical",
+  "kind": "Startup",
+  "studio": "TECHNOFOUNDERS ET TFP",
+  "linkedinUrl": "https://www.linkedin.com/company/plasana-medical/",
+  "websiteUrl": "https://plasana-medical.com/",
+  "description": "Développe un dispositif à plasma froid destiné au traitement non invasif des plaies chroniques.",
+  "status": "Actif"
+ },
+ {
+  "name": "IMAGINATION MACHINE",
+  "searchName": "Imagination Machine",
+  "kind": "Studio",
+  "studio": "IMAGINATION MACHINE",
+  "linkedinUrl": "https://www.linkedin.com/company/imaginationmachine/posts/?feedView=all",
+  "websiteUrl": "https://www.imagination-machine.com/",
+  "description": "Startup studio qui accompagne des entrepreneurs dans la création et le lancement de nouvelles entreprises.",
+  "status": "Actif"
+ },
+ {
+  "name": "Jho",
+  "searchName": "Jho",
+  "kind": "Startup",
+  "studio": "IMAGINATION MACHINE",
+  "linkedinUrl": "https://www.linkedin.com/company/jho-fr/?originalSubdomain=fr",
+  "websiteUrl": "https://www.jho.fr/",
+  "description": "Commercialise des protections périodiques et produits d’hygiène intime biologiques, avec un modèle engagé sur la santé et l’impact social.",
+  "status": "Actif"
+ },
+ {
+  "name": "Smala (Il Était Plusieurs Fois)",
+  "searchName": "Smala",
+  "kind": "Startup",
+  "studio": "IMAGINATION MACHINE",
+  "linkedinUrl": "https://www.linkedin.com/company/smala/?originalSubdomain=fr",
+  "websiteUrl": "https://www.smala.com/",
+  "description": "Propose une plateforme de seconde main pour acheter et revendre des vêtements pour enfants.",
+  "status": "Actif"
+ },
+ {
+  "name": "UpTogether",
+  "searchName": "UpTogether",
+  "kind": "Startup",
+  "studio": "IMAGINATION MACHINE",
+  "linkedinUrl": "https://www.linkedin.com/company/uptogether/",
+  "websiteUrl": "https://uptogether.co/",
+  "description": "Développe une solution dont l’objectif est de faciliter l’entraide ou la collaboration, avec un positionnement public précis à confirmer.",
+  "status": "Actif"
+ },
+ {
+  "name": "Vite Mon Marché",
+  "searchName": "Vite Mon Marché",
+  "kind": "Startup",
+  "studio": "IMAGINATION MACHINE",
+  "linkedinUrl": "https://www.linkedin.com/company/vitemonmarch%C3%A9/",
+  "websiteUrl": "https://www.vitemonmarche.fr/",
+  "description": "Service de livraison à domicile de produits frais et locaux provenant de marchés et de commerçants de proximité.",
+  "status": "Actif"
+ },
+ {
+  "name": "Beem",
+  "searchName": "Beem",
+  "kind": "Startup",
+  "studio": "IMAGINATION MACHINE",
+  "linkedinUrl": "https://www.linkedin.com/company/beemenergy/",
+  "websiteUrl": "https://beem.energy/",
+  "description": "Conçoit des kits solaires et solutions de gestion énergétique pour permettre aux particuliers de produire et piloter leur électricité.",
+  "status": "Actif"
+ },
+ {
+  "name": "Toygether (Les Mini Mondes)",
+  "searchName": "Toygether",
+  "kind": "Startup",
+  "studio": "IMAGINATION MACHINE",
+  "linkedinUrl": "https://www.linkedin.com/company/toygether/about/",
+  "websiteUrl": "https://lesminimondes.fr/",
+  "description": "Crée des magazines, jeux et jouets éducatifs qui font découvrir le monde aux enfants.",
+  "status": "Actif"
+ },
+ {
+  "name": "River Home",
+  "searchName": "river home",
+  "kind": "Startup",
+  "studio": "IMAGINATION MACHINE",
+  "linkedinUrl": "https://www.linkedin.com/company/river-home/?originalSubdomain=fr",
+  "websiteUrl": null,
+  "description": "Développe une offre liée à l’habitat dont le positionnement public précis reste à confirmer.",
+  "status": "Sans site internet"
+ },
+ {
+  "name": "Good steps",
+  "searchName": "Good steps",
+  "kind": "Startup",
+  "studio": "IMAGINATION MACHINE",
+  "linkedinUrl": null,
+  "websiteUrl": null,
+  "description": "Ancienne solution numérique liée au suivi de l’impact environnemental, désormais rachetée par Sami.",
+  "status": "Sans site internet"
+ },
+ {
+  "name": "BlueCare Discovery",
+  "searchName": "BlueCare discovery",
+  "kind": "Startup",
+  "studio": "IMAGINATION MACHINE",
+  "linkedinUrl": "https://www.linkedin.com/company/bluecare-discovery/?originalSubdomain=fr",
+  "websiteUrl": "https://bluecare-discovery.com/",
+  "description": "Développe des solutions biotechnologiques ou thérapeutiques, avec un positionnement public détaillé restant à confirmer.",
+  "status": "Actif"
+ },
+ {
+  "name": "IMAGINATION MACHINE 2",
+  "searchName": "Imagination Machine",
+  "kind": "Studio",
+  "studio": "IMAGINATION MACHINE 2",
+  "linkedinUrl": "https://www.linkedin.com/company/imaginationmachine/posts/?feedView=all",
+  "websiteUrl": "https://www.imagination-machine.com/",
+  "description": "Startup studio qui accompagne des entrepreneurs dans la création et le lancement de nouvelles entreprises.",
+  "status": "Actif"
+ },
+ {
+  "name": "Prolong",
+  "searchName": "Prolong",
+  "kind": "Startup",
+  "studio": "IMAGINATION MACHINE 2",
+  "linkedinUrl": "https://www.linkedin.com/company/prolong-tech/",
+  "websiteUrl": "https://prolong.co/",
+  "description": "Propose une plateforme de services permettant aux marques d’allonger la durée de vie de leurs produits grâce à la réparation, l’entretien et la seconde main.",
+  "status": "Actif"
+ },
+ {
+  "name": "Imicrobes",
+  "searchName": "iMicrobes",
+  "kind": "Startup",
+  "studio": "IMAGINATION MACHINE 2",
+  "linkedinUrl": "https://www.linkedin.com/company/industrial-microbes/",
+  "websiteUrl": "https://imicrobes.eu/",
+  "description": "Développe des solutions fondées sur les micro-organismes pour des applications industrielles ou environnementales.",
+  "status": "Actif"
+ },
+ {
+  "name": "Zest for life",
+  "searchName": "Zest for Life",
+  "kind": "Startup",
+  "studio": "IMAGINATION MACHINE 2",
+  "linkedinUrl": "https://www.linkedin.com/company/zestforlife/",
+  "websiteUrl": null,
+  "description": "Développe une offre dédiée au bien-être ou à la santé, dont le positionnement public précis reste à confirmer.",
+  "status": "Sans site internet"
+ },
+ {
+  "name": "Cockpit Agriculture",
+  "searchName": "Cockpit Agriculture",
+  "kind": "Startup",
+  "studio": "IMAGINATION MACHINE 2",
+  "linkedinUrl": "https://www.linkedin.com/company/cockpit-agriculture/?originalSubdomain=fr",
+  "websiteUrl": "https://cockpit-agriculture.com/",
+  "description": "Édite une plateforme de pilotage qui aide les exploitations agricoles à suivre leurs opérations, leurs données et leur performance.",
+  "status": "Actif"
+ },
+ {
+  "name": "Go Play Fully (Outgoing)",
+  "searchName": "Outgoing",
+  "kind": "Startup",
+  "studio": "IMAGINATION MACHINE 2",
+  "linkedinUrl": "https://www.linkedin.com/company/out-going/",
+  "websiteUrl": "https://outgoing.fr/",
+  "description": "Propose des expériences et activités destinées à faciliter les sorties, rencontres ou loisirs en groupe.",
+  "status": "Actif"
+ },
+ {
+  "name": "BonAirClub",
+  "searchName": "Bon Air Club",
+  "kind": "Startup",
+  "studio": "IMAGINATION MACHINE 2",
+  "linkedinUrl": "https://www.linkedin.com/company/bon-air-club/?originalSubdomain=fr",
+  "websiteUrl": "https://www.bonairclub.fr/",
+  "description": "Propose une solution ou communauté liée à la qualité de l’air et au bien-être, avec un positionnement précis à confirmer.",
+  "status": "Actif"
+ },
+ {
+  "name": "Kompa",
+  "searchName": "Kompa",
+  "kind": "Startup",
+  "studio": "IMAGINATION MACHINE 2",
+  "linkedinUrl": "https://www.linkedin.com/company/kompapro/?originalSubdomain=fr",
+  "websiteUrl": "https://kompa.com/",
+  "description": "Développe une solution numérique dont le positionnement public précis reste à confirmer.",
+  "status": "Actif"
+ },
+ {
+  "name": "Motiv",
+  "searchName": "Motiv",
+  "kind": "Startup",
+  "studio": "IMAGINATION MACHINE 2",
+  "linkedinUrl": "https://www.linkedin.com/company/motivcx/",
+  "websiteUrl": null,
+  "description": "Développe une solution centrée sur la motivation ou l’engagement, dont le positionnement public précis reste à confirmer.",
+  "status": "Sans site internet"
+ },
+ {
+  "name": "Holo",
+  "searchName": "Holo",
+  "kind": "Startup",
+  "studio": "IMAGINATION MACHINE 2",
+  "linkedinUrl": null,
+  "websiteUrl": null,
+  "description": "Projet dont l’activité précise n’a pas pu être confirmée à partir des informations publiques disponibles.",
+  "status": "Sans site internet"
+ },
+ {
+  "name": "KANOPEE",
+  "searchName": "Kanopee",
+  "kind": "Studio",
+  "studio": "KANOPEE",
+  "linkedinUrl": "https://www.linkedin.com/company/kanopeestudio/posts/?feedView=all",
+  "websiteUrl": "https://kanopee.io/",
+  "description": "Développe une solution numérique dont le positionnement public précis reste à confirmer.",
+  "status": "Actif"
+ },
+ {
+  "name": "ID Développement (Subclic)",
+  "searchName": "Subclic",
+  "kind": "Startup",
+  "studio": "KANOPEE",
+  "linkedinUrl": "https://www.linkedin.com/company/subclic.com/?original_referer=https%3A%2F%2Fwww%2Egoogle%2Ecom%2F&originalSubdomain=fr",
+  "websiteUrl": "https://www.subclic.com/",
+  "description": "Édite une plateforme qui centralise la contractualisation, la conformité et le pilotage des sous-traitants du bâtiment.",
+  "status": "Actif"
+ },
+ {
+  "name": "Conformitee",
+  "searchName": "Conformitee",
+  "kind": "Startup",
+  "studio": "KANOPEE",
+  "linkedinUrl": "https://www.linkedin.com/company/conformitee/?originalSubdomain=fr",
+  "websiteUrl": "https://www.conformitee.fr/",
+  "description": "Édite une plateforme collaborative qui simplifie la collecte, la mise à jour et le partage des dossiers KYC entre entreprises et banques.",
+  "status": "Actif"
+ },
+ {
+  "name": "Lowit",
+  "searchName": "Lowit",
+  "kind": "Startup",
+  "studio": "KANOPEE",
+  "linkedinUrl": "https://www.linkedin.com/company/lowit/?originalSubdomain=fr",
+  "websiteUrl": "https://lowit.fr/",
+  "description": "stratégie pour rénovation énergétique du parc immobilier tertiaire",
+  "status": "Actif"
+ },
+ {
+  "name": "Docouvex (Keepeo)",
+  "searchName": "Keepéo",
+  "kind": "Startup",
+  "studio": "KANOPEE",
+  "linkedinUrl": "https://www.linkedin.com/company/keepeo/?originalSubdomain=fr",
+  "websiteUrl": "https://keepeo.fr/",
+  "description": "Édite une plateforme collaborative permettant de créer, organiser et partager les dossiers des ouvrages exécutés dans le bâtiment.",
+  "status": "Actif"
+ },
+ {
+  "name": "Cygogn",
+  "searchName": "Cygogn",
+  "kind": "Startup",
+  "studio": "KANOPEE",
+  "linkedinUrl": "https://www.linkedin.com/company/cygogn/?originalSubdomain=fr",
+  "websiteUrl": "https://cygogn.com/",
+  "description": "Développe une solution numérique pour le secteur du bâtiment, dont le positionnement public précis reste à confirmer.",
+  "status": "Actif"
+ },
+ {
+  "name": "Nexxio",
+  "searchName": "Nexxio",
+  "kind": "Startup",
+  "studio": "KANOPEE",
+  "linkedinUrl": "https://www.linkedin.com/company/nexxio-fr/?originalSubdomain=fr",
+  "websiteUrl": "https://nexxio.fr/",
+  "description": "solution SaaS, connecte bailleurs/gestionnaires et entreprises du bâtiment pour planifier, suivre et valider les travaux simplement, en temps réel.",
+  "status": "Actif"
+ },
+ {
+  "name": "Blic",
+  "searchName": "BLIC",
+  "kind": "Startup",
+  "studio": "KANOPEE",
+  "linkedinUrl": "https://www.linkedin.com/company/blic.pro/?originalSubdomain=fr",
+  "websiteUrl": "https://blic.io/",
+  "description": "locker de livraison intelligent qui simplifie les livraisons de colis sur les chantiers et sites industriels",
+  "status": "Actif"
+ },
+ {
+  "name": "Faircost",
+  "searchName": "FairCost",
+  "kind": "Startup",
+  "studio": "KANOPEE",
+  "linkedinUrl": "https://www.linkedin.com/company/thefaircost/?originalSubdomain=fr",
+  "websiteUrl": "https://www.thefaircost.com/",
+  "description": "Solution collaborative de gestion du compte prorata en macro-lots ou lots séparés",
+  "status": "Actif"
+ },
+ {
+  "name": "M2A Conseils (LocalTeams)",
+  "searchName": "localteams",
+  "kind": "Startup",
+  "studio": "KANOPEE",
+  "linkedinUrl": "https://www.linkedin.com/company/localteams/?originalSubdomain=fr",
+  "websiteUrl": "https://locallyteams.com/",
+  "description": "Faciliter & Financer les travaux du second-oeuvre du BTP, par la mise en relation des Fabricants et des Poseurs locaux.",
+  "status": "Actif"
+ },
+ {
+  "name": "Zen Modular",
+  "searchName": "Zen MODULAR",
+  "kind": "Startup",
+  "studio": "KANOPEE",
+  "linkedinUrl": "https://www.linkedin.com/company/zen-modular/?originalSubdomain=fr",
+  "websiteUrl": "https://www.zen-modular.com/",
+  "description": "Plateforme digitale de conception de bâtiments modulaires",
+  "status": "Actif"
+ },
+ {
+  "name": "Efficap Energie",
+  "searchName": "EFFICAP-ENERGIE",
+  "kind": "Startup",
+  "studio": "KANOPEE",
+  "linkedinUrl": "https://www.linkedin.com/company/efficap-energie-officiel/?originalSubdomain=fr",
+  "websiteUrl": "https://efficap-energie.fr/",
+  "description": "solutions techniques pour apporter confort et sobriété énergétique aux grands ensembles immobiliers dotés de chauffage collectif.",
+  "status": "Actif"
+ },
+ {
+  "name": "Arquos",
+  "searchName": "Aequos",
+  "kind": "Startup",
+  "studio": "KANOPEE",
+  "linkedinUrl": "https://www.linkedin.com/company/aequos-sd-wan/?originalSubdomain=uk",
+  "websiteUrl": "https://aequos.fr/",
+  "description": "un service de conseil qui accompagnera les clients dans leur processus de restructuration technologique, en révolutionnant la manière dont leur entreprise est gérée.",
+  "status": "Actif"
+ },
+ {
+  "name": "ClicNwork",
+  "searchName": "ClicNwork",
+  "kind": "Startup",
+  "studio": "KANOPEE",
+  "linkedinUrl": "https://www.linkedin.com/company/ats-crm-enso/",
+  "websiteUrl": "https://enso.work/",
+  "description": "plateforme dynamique de gestion de carrière dédiée aux acteurs de l'emploi et aux candidats de qualification intermédiaire.",
+  "status": "Actif"
+ },
+ {
+  "name": "Kardino (ex FOG)",
+  "searchName": "Kardino",
+  "kind": "Startup",
+  "studio": "KANOPEE",
+  "linkedinUrl": "https://www.linkedin.com/company/kardino/",
+  "websiteUrl": "https://kardino.fr/",
+  "description": "Transformer le DPE en opportunités ! L'outil d'aide à la décision simple et rapide pour la rénovation énergétique",
+  "status": "Actif"
+ },
+ {
+  "name": "Seventee (ex DUL)",
+  "searchName": "Seventee",
+  "kind": "Startup",
+  "studio": "KANOPEE",
+  "linkedinUrl": "https://www.linkedin.com/company/seventee/",
+  "websiteUrl": "https://seventee.io/",
+  "description": "Plateforme communautaire et circulaire hors marché, qui optimise le parcours locatif.",
+  "status": "Actif"
+ },
+ {
+  "name": "Kydoc",
+  "searchName": "Bunqr",
+  "kind": "Startup",
+  "studio": "KANOPEE",
+  "linkedinUrl": "https://www.linkedin.com/company/bunqr-passeport/",
+  "websiteUrl": "https://mybunqr.com/",
+  "description": "Centralisez les formations, habilitations et autorisations de vos équipes chantier dans un passeport prévention simple, digital et toujours à jour.",
+  "status": "Actif"
+ },
+ {
+  "name": "Skribe (ex DUI)",
+  "searchName": "Skribe",
+  "kind": "Startup",
+  "studio": "KANOPEE",
+  "linkedinUrl": "https://www.linkedin.com/company/skribe-interim/posts/?feedView=all",
+  "websiteUrl": "https://skribe.ai/",
+  "description": "app pour RH pour automatiser et sécuriser la gestion documentaire des candidats grâce à l'IA.",
+  "status": "Actif"
+ },
+ {
+  "name": "4ELEMENTS FUND 1",
+  "searchName": "4elements",
+  "kind": "Studio",
+  "studio": "4ELEMENTS FUND 1",
+  "linkedinUrl": "https://www.linkedin.com/company/4elements-ventures/posts/?feedView=all",
+  "websiteUrl": "https://www.4elements.studio/",
+  "description": "Venture studio et investisseur spécialisé dans la création et le financement de solutions pour la transition environnementale.",
+  "status": "Actif"
+ },
+ {
+  "name": "Bluefins",
+  "searchName": "Bluefins",
+  "kind": "Startup",
+  "studio": "4ELEMENTS FUND 1",
+  "linkedinUrl": "https://www.linkedin.com/company/bluefins-systems/?originalSubdomain=fr",
+  "websiteUrl": "https://bluefins.eu/",
+  "description": "Décarboniser le transport maritime grâce à des systèmes de propulsion zéro émission inspirés des baleines",
+  "status": "Actif"
+ },
+ {
+  "name": "Cedrus Solutions",
+  "searchName": "Cedrus Solutions",
+  "kind": "Startup",
+  "studio": "4ELEMENTS FUND 1",
+  "linkedinUrl": "https://www.linkedin.com/company/cedrus-solutions/",
+  "websiteUrl": "https://cedrus.solutions/",
+  "description": "solutions innovantes dans les domaines de l’énergie, du bâtiment et de l'intelligence artificielle, avec comme principaux objectifs la massification de la rénovation énergétique et la création d'impact dans le processus de décarbonation du parc immobilier.",
+  "status": "Actif"
+ },
+ {
+  "name": "NetCarbon",
+  "searchName": "netcarbon",
+  "kind": "Startup",
+  "studio": "4ELEMENTS FUND 1",
+  "linkedinUrl": "https://www.linkedin.com/company/netcarbon/?originalSubdomain=fr",
+  "websiteUrl": "https://www.netcarbon.fr/",
+  "description": "application qui accompagne les acteurs de l’immobilier et de l’aménagement urbain dans l’évaluation, la simulation et l’amélioration de l’impact environnemental de leurs projets.",
+  "status": "Actif"
+ },
+ {
+  "name": "Aqua Green Protect",
+  "searchName": "Aqua Green Protect",
+  "kind": "Startup",
+  "studio": "4ELEMENTS FUND 1",
+  "linkedinUrl": "https://www.linkedin.com/in/st%C3%A9phane-franc-76059826a/",
+  "websiteUrl": null,
+  "description": "Développement d’une mousse isolante pour protéger les vignes du gel de printemps",
+  "status": "Sans site internet"
+ },
+ {
+  "name": "CaliCO2",
+  "searchName": "CaliCO2",
+  "kind": "Startup",
+  "studio": "4ELEMENTS FUND 1",
+  "linkedinUrl": "https://www.linkedin.com/company/calico2company/?originalSubdomain=fr",
+  "websiteUrl": "https://www.calico2.com/",
+  "description": "Procédé de capture et de libération de CO₂ assisté par électrolyse utilisant des matériaux à base d'hydroxydes doubles en couches.",
+  "status": "Actif"
+ },
+ {
+  "name": "Ayakem",
+  "searchName": "Ayakem",
+  "kind": "Startup",
+  "studio": "4ELEMENTS FUND 1",
+  "linkedinUrl": "https://www.linkedin.com/company/ayakem/?originalSubdomain=fr",
+  "websiteUrl": null,
+  "description": "procédé de photocatalyse valorisant des molécules biosourcées en substitution du pétrole.",
+  "status": "Sans site internet"
+ },
+ {
+  "name": "WatAO",
+  "searchName": "WatAO",
+  "kind": "Startup",
+  "studio": "4ELEMENTS FUND 1",
+  "linkedinUrl": null,
+  "websiteUrl": null,
+  "description": "",
+  "status": "Sans site internet"
+ },
+ {
+  "name": "AGRILIFE STUDIO",
+  "searchName": "Agrilife Studio",
+  "kind": "Studio",
+  "studio": "AGRILIFE STUDIO",
+  "linkedinUrl": "https://www.linkedin.com/company/agrilife-studio/posts/?feedView=all",
+  "websiteUrl": "https://agrilifestudio.com/",
+  "description": "Impact Startup Studio dedicated to AgriTech",
+  "status": "Actif"
+ },
+ {
+  "name": "Surus Connect",
+  "searchName": "Surus Connect",
+  "kind": "Startup",
+  "studio": "AGRILIFE STUDIO",
+  "linkedinUrl": "https://www.linkedin.com/company/surus-connect/?originalSubdomain=fr",
+  "websiteUrl": null,
+  "description": "solution de prévention et de sécurité physique à destination des travailleurs agricoles et ruraux.",
+  "status": "Sans site internet"
+ },
+ {
+  "name": "Biom Innov",
+  "searchName": "Biom InnoV",
+  "kind": "Startup",
+  "studio": "AGRILIFE STUDIO",
+  "linkedinUrl": "https://www.linkedin.com/company/biominnov/?originalSubdomain=fr",
+  "websiteUrl": null,
+  "description": "Biosolutions pour la santé des plantes Le vivant pour défendre le vivant",
+  "status": "Sans site internet"
+ },
+ {
+  "name": "Seegenio",
+  "searchName": "SEEGENIO",
+  "kind": "Startup",
+  "studio": "AGRILIFE STUDIO",
+  "linkedinUrl": "https://www.linkedin.com/company/seegenio/",
+  "websiteUrl": "https://seegenio.com/",
+  "description": "Révolutionner l’accouvage pour une industrie volaillère plus performante et responsable",
+  "status": "Actif"
+ },
+ {
+  "name": "Tweegene",
+  "searchName": "Tweegene",
+  "kind": "Startup",
+  "studio": "AGRILIFE STUDIO",
+  "linkedinUrl": null,
+  "websiteUrl": null,
+  "description": "",
+  "status": "Sans site internet"
+ },
+ {
+  "name": "Caspario",
+  "searchName": "Caspario",
+  "kind": "Startup",
+  "studio": "AGRILIFE STUDIO",
+  "linkedinUrl": null,
+  "websiteUrl": null,
+  "description": "",
+  "status": "Sans site internet"
+ },
+ {
+  "name": "IGNITER EUROPE",
+  "searchName": "General Inception",
+  "kind": "Studio",
+  "studio": "IGNITER EUROPE",
+  "linkedinUrl": "https://www.linkedin.com/company/generalinception/posts/?feedView=all",
+  "websiteUrl": "https://www.generalinception.com/",
+  "description": "Venture builder de biotechnologies qui crée et finance des entreprises issues d’innovations scientifiques de rupture.",
+  "status": "Actif"
+ },
+ {
+  "name": "Nickl Therapeutics",
+  "searchName": "Nickl Therapeutics",
+  "kind": "Startup",
+  "studio": "IGNITER EUROPE",
+  "linkedinUrl": null,
+  "websiteUrl": null,
+  "description": "Société de biotechnologie développant des thérapies, dont les indications et la plateforme précises restent à confirmer.",
+  "status": "Sans site internet"
+ },
+ {
+  "name": "Abbelight",
+  "searchName": "Abbelight",
+  "kind": "Startup",
+  "studio": "IGNITER EUROPE",
+  "linkedinUrl": "https://www.linkedin.com/company/abbelight/",
+  "websiteUrl": "https://abberior-instruments.com/abbelight/",
+  "description": "De la microscopie à la nanoscopie _ Des solutions de bio-imagerie évolutives et des compétences multiples pour accélérer vos projets d'imagerie",
+  "status": "Actif"
+ },
+ {
+  "name": "Pharmacelera",
+  "searchName": "Pharmacelera",
+  "kind": "Startup",
+  "studio": "IGNITER EUROPE",
+  "linkedinUrl": "https://www.linkedin.com/company/pharmacelera/",
+  "websiteUrl": "https://pharmacelera.com/",
+  "description": "Mécanique quantique et apprentissage automatique au service de la découverte de médicaments",
+  "status": "Actif"
+ },
+ {
+  "name": "Gauddi Inc",
+  "searchName": "Gauddi Inc",
+  "kind": "Startup",
+  "studio": "IGNITER EUROPE",
+  "linkedinUrl": null,
+  "websiteUrl": null,
+  "description": "",
+  "status": "Sans site internet"
+ },
+ {
+  "name": "Tavira Therapeutics",
+  "searchName": "Tavira Therapeutics",
+  "kind": "Startup",
+  "studio": "IGNITER EUROPE",
+  "linkedinUrl": "https://www.linkedin.com/company/tavira-therapeutics/",
+  "websiteUrl": "https://www.taviratx.com/",
+  "description": "plateforme modulaire de nouvelle génération basée sur la capside de l'AAV, visant à améliorer l'administration de transgènes spécifiques à certains tissus dans le cadre de la thérapie génique",
+  "status": "Actif"
+ },
+ {
+  "name": "Biocellis",
+  "searchName": "BIOCELLIS",
+  "kind": "Startup",
+  "studio": "IGNITER EUROPE",
+  "linkedinUrl": "https://www.linkedin.com/company/biocellis/",
+  "websiteUrl": "https://biocellis.com/",
+  "description": "Les tests immunologiques de nouvelle génération",
+  "status": "Actif"
+ },
+ {
+  "name": "sCellgen",
+  "searchName": "sCellgen",
+  "kind": "Startup",
+  "studio": "IGNITER EUROPE",
+  "linkedinUrl": "https://www.linkedin.com/company/scellgen-com/",
+  "websiteUrl": null,
+  "description": "Développe des technologies liées aux cellules souches ou à la génération de cellules pour la recherche et les thérapies.",
+  "status": "Sans site internet"
+ },
+ {
+  "name": "Ennovate Pharma",
+  "searchName": "Ennovate Pharma",
+  "kind": "Startup",
+  "studio": "IGNITER EUROPE",
+  "linkedinUrl": "https://www.linkedin.com/company/ennovate-pharma/",
+  "websiteUrl": "https://ennovatetx.com/",
+  "description": "Société pharmaceutique développant de nouveaux candidats médicaments pour des besoins médicaux non satisfaits.",
+  "status": "Actif"
+ },
+ {
+  "name": "Enable Medecine",
+  "searchName": "Enable Medicine",
+  "kind": "Startup",
+  "studio": "IGNITER EUROPE",
+  "linkedinUrl": "https://www.linkedin.com/company/enable-medicine/posts/?feedView=all",
+  "websiteUrl": "https://www.enablemedicine.com/",
+  "description": "Développe une plateforme d’analyse d’images tissulaires et de biologie spatiale alimentée par l’IA pour la recherche biomédicale.",
+  "status": "Actif"
+ },
+ {
+  "name": "Ringlet Therapeutics",
+  "searchName": "Ringlet Therapeutics",
+  "kind": "Startup",
+  "studio": "IGNITER EUROPE",
+  "linkedinUrl": null,
+  "websiteUrl": null,
+  "description": "Société de biotechnologie développant des thérapies, dont la plateforme et les indications précises restent à confirmer.",
+  "status": "Sans site internet"
+ },
+ {
+  "name": "Resolve M Therapeutics",
+  "searchName": "Resolve M Therapeutics",
+  "kind": "Startup",
+  "studio": "IGNITER EUROPE",
+  "linkedinUrl": null,
+  "websiteUrl": null,
+  "description": "",
+  "status": "Sans site internet"
+ },
+ {
+  "name": "OSS VENTURES",
+  "searchName": "OSS Ventures",
+  "kind": "Studio",
+  "studio": "OSS VENTURES",
+  "linkedinUrl": "https://www.linkedin.com/company/oss-ventures/posts/?feedView=all",
+  "websiteUrl": "https://www.oss.ventures/",
+  "description": "Startup studio qui crée des éditeurs de logiciels B2B destinés à digitaliser et améliorer la performance des opérations industrielles.",
+  "status": "Actif"
+ },
+ {
+  "name": "Automi",
+  "searchName": "Automi AI",
+  "kind": "Startup",
+  "studio": "OSS VENTURES",
+  "linkedinUrl": "https://www.linkedin.com/company/automi-ai/?originalSubdomain=fr",
+  "websiteUrl": "https://automi.ai/",
+  "description": "next-gen web, powered by AI.",
+  "status": "Actif"
+ },
+ {
+  "name": "Bonx",
+  "searchName": "Bonx",
+  "kind": "Startup",
+  "studio": "OSS VENTURES",
+  "linkedinUrl": "https://www.linkedin.com/company/bonx-manufacturing/posts/?feedView=all",
+  "websiteUrl": "https://bonx.com/",
+  "description": "The AI-native manufacturing ERP that fits how you work, and works while you sleep.",
+  "status": "Actif"
+ },
+ {
+  "name": "Cognyx Software",
+  "searchName": "Cognyx",
+  "kind": "Startup",
+  "studio": "OSS VENTURES",
+  "linkedinUrl": "https://www.linkedin.com/company/cognyxai/?originalSubdomain=fr",
+  "websiteUrl": "https://www.cognyx.io/",
+  "description": "reinvent Hardware Engineering for the AI era",
+  "status": "Actif"
+ },
+ {
+  "name": "Cybeletech",
+  "searchName": "Cybeletech",
+  "kind": "Startup",
+  "studio": "OSS VENTURES",
+  "linkedinUrl": "https://www.linkedin.com/company/cybeletech/?originalSubdomain=fr",
+  "websiteUrl": "https://cybeletech.com/",
+  "description": "Digital Twin of living vegetals",
+  "status": "Actif"
+ },
+ {
+  "name": "Fabriq",
+  "searchName": "Fabriq",
+  "kind": "Startup",
+  "studio": "OSS VENTURES",
+  "linkedinUrl": "https://www.linkedin.com/company/fabriq-team/posts/?feedView=all",
+  "websiteUrl": "https://www.fabriq.tech/",
+  "description": "helps industrial teams detect, escalate and resolve issues faster.",
+  "status": "Actif"
+ },
+ {
+  "name": "Juno",
+  "searchName": "Juno",
+  "kind": "Startup",
+  "studio": "OSS VENTURES",
+  "linkedinUrl": "https://www.linkedin.com/company/juno-tech/?originalSubdomain=fr",
+  "websiteUrl": "https://www.juno.tech/",
+  "description": "logiciel pour suivre précisément et en temps réel de l’état de la production.",
+  "status": "Actif"
+ },
+ {
+  "name": "Kraaft",
+  "searchName": "Kraaft",
+  "kind": "Startup",
+  "studio": "OSS VENTURES",
+  "linkedinUrl": "https://www.linkedin.com/company/kraaftfrance/?originalSubdomain=fr",
+  "websiteUrl": "https://www.kraaft.co/",
+  "description": "the “WhatsApp for construction,”",
+  "status": "Actif"
+ },
+ {
+  "name": "La Ruche",
+  "searchName": "La Ruche",
+  "kind": "Startup",
+  "studio": "OSS VENTURES",
+  "linkedinUrl": "https://www.linkedin.com/company/la-ruche-innovation/?originalSubdomain=fr",
+  "websiteUrl": null,
+  "description": "La Ruche®️ forme, accompagne, conseille, soutient, offre un espace pour vous réaliser partout en France",
+  "status": "Sans site internet"
+ },
+ {
+  "name": "Mercateam",
+  "searchName": "Mercateam",
+  "kind": "Startup",
+  "studio": "OSS VENTURES",
+  "linkedinUrl": "https://www.linkedin.com/company/mercateam-france/posts/?feedView=all",
+  "websiteUrl": "https://merca.team/",
+  "description": "La plateforme de gestion des compétences en atelier permettant de centraliser le savoir-faire, d'accélérer les formations et d'élaborer des plannings conformes aux exigences réglementaires",
+  "status": "Actif"
+ },
+ {
+  "name": "Myc",
+  "searchName": "MyC",
+  "kind": "Startup",
+  "studio": "OSS VENTURES",
+  "linkedinUrl": "https://www.linkedin.com/company/myc-medtech/?originalSubdomain=fr",
+  "websiteUrl": null,
+  "description": "Gérez des programmes de santé et des établissements médicaux dans n'importe quel environnement, et accédez à des données de santé pertinentes.",
+  "status": "Sans site internet"
+ },
+ {
+  "name": "Vitesse (ex. Niagara)",
+  "searchName": "Niagara",
+  "kind": "Startup",
+  "studio": "OSS VENTURES",
+  "linkedinUrl": "https://www.linkedin.com/company/niagara-tech/?originalSubdomain=fr",
+  "websiteUrl": null,
+  "description": "Plateforme de données industrielles. Ouverte, sans code et basée sur l'IA.",
+  "status": "Sans site internet"
+ },
+ {
+  "name": "Nrjx",
+  "searchName": "NRJx",
+  "kind": "Startup",
+  "studio": "OSS VENTURES",
+  "linkedinUrl": "https://www.linkedin.com/company/nrjx/posts/?feedView=all",
+  "websiteUrl": null,
+  "description": "logiciel intelligent s'appuie sur la mesure des données industrielles pour déceler et supprimer le gaspillage énergétique sur les sites industriels !",
+  "status": "Sans site internet"
+ },
+ {
+  "name": "Oplit",
+  "searchName": "Oplit",
+  "kind": "Startup",
+  "studio": "OSS VENTURES",
+  "linkedinUrl": "https://www.linkedin.com/company/oplit/?originalSubdomain=fr",
+  "websiteUrl": "https://www.oplit.com/",
+  "description": "Nous aidons les entreprises industrielles à améliorer la rentabilité de leurs activités grâce à une solution de planification de la production conçue pour s'adapter à toute échelle.",
+  "status": "Actif"
+ },
+ {
+  "name": "Cinqo (ex Wastex (Eugene))",
+  "searchName": "Cinqo",
+  "kind": "Startup",
+  "studio": "OSS VENTURES",
+  "linkedinUrl": "https://www.linkedin.com/company/cinqo-france/?originalSubdomain=fr",
+  "websiteUrl": "https://cinqo.fr/",
+  "description": "plateforme qui impacte et digitalise vos flux de déchets industriels pour les réduire ou les flécher vers les meilleurs exutoires.",
+  "status": "Actif"
+ },
+ {
+  "name": "Relief Software",
+  "searchName": "Relief",
+  "kind": "Startup",
+  "studio": "OSS VENTURES",
+  "linkedinUrl": "https://www.linkedin.com/company/relief-ai/posts/?feedView=all",
+  "websiteUrl": "https://www.relief-app.com/",
+  "description": "assistant personnel IA qui améliore la performance de vos devis.",
+  "status": "Actif"
+ },
+ {
+  "name": "Flowlity",
+  "searchName": "Flowlity",
+  "kind": "Startup",
+  "studio": "OSS VENTURES",
+  "linkedinUrl": "https://www.linkedin.com/company/flowlity/",
+  "websiteUrl": "https://www.flowlity.com/",
+  "description": "permet une planification résiliente afin d'éviter les excédents et les ruptures de stock.",
+  "status": "Actif"
+ },
+ {
+  "name": "Parsio",
+  "searchName": "Parsio",
+  "kind": "Startup",
+  "studio": "OSS VENTURES",
+  "linkedinUrl": "https://www.linkedin.com/company/parsio-ai/",
+  "websiteUrl": "https://parsio.io/",
+  "description": "reconstruire le centre névralgique de l'approvisionnement industriel.",
+  "status": "Actif"
+ },
+ {
+  "name": "Yoshu",
+  "searchName": "Yoshu",
+  "kind": "Startup",
+  "studio": "OSS VENTURES",
+  "linkedinUrl": "https://www.linkedin.com/company/yoshu-ai/posts/?feedView=all",
+  "websiteUrl": null,
+  "description": "Plateforme de renseignements de première ligne pour les secteurs utilisant des équipements lourds",
+  "status": "Sans site internet"
+ },
+ {
+  "name": "Vela AI",
+  "searchName": "Vela AI",
+  "kind": "Startup",
+  "studio": "OSS VENTURES",
+  "linkedinUrl": "https://www.linkedin.com/company/vela-ai-app/posts/?feedView=all",
+  "websiteUrl": "https://www.vela.ai/",
+  "description": "Plateforme de gestion des performances intégrant l'IA. Elle construit l'arborescence des indicateurs de votre entreprise, la maintient à jour et y déploie des agents.",
+  "status": "Actif"
+ },
+ {
+  "name": "Steero",
+  "searchName": "Steero",
+  "kind": "Startup",
+  "studio": "OSS VENTURES",
+  "linkedinUrl": null,
+  "websiteUrl": null,
+  "description": "",
+  "status": "Sans site internet"
+ },
+ {
+  "name": "CYGO VENTURE BUIDLER 1",
+  "searchName": "CyGO Entrepreneurs",
+  "kind": "Studio",
+  "studio": "CYGO VENTURE BUIDLER 1",
+  "linkedinUrl": "https://www.linkedin.com/company/cygoentrepreneurs/posts/?feedView=all",
+  "websiteUrl": "https://cygo-entrepreneurs.com/",
+  "description": "Donner aux entrepreneurs européens les moyens de bâtir un avenir sûr",
+  "status": "Actif"
+ },
+ {
+  "name": "Glev",
+  "searchName": "Glev",
+  "kind": "Startup",
+  "studio": "CYGO VENTURE BUIDLER 1",
+  "linkedinUrl": "https://www.linkedin.com/company/glev-security/posts/?feedView=all",
+  "websiteUrl": null,
+  "description": "Plateforme agile de correction des failles de sécurité du code.",
+  "status": "Sans site internet"
+ },
+ {
+  "name": "Harven",
+  "searchName": "HARVEN",
+  "kind": "Startup",
+  "studio": "CYGO VENTURE BUIDLER 1",
+  "linkedinUrl": "https://www.linkedin.com/company/harven-security/posts/?feedView=all",
+  "websiteUrl": null,
+  "description": "plateforme Agentic pour Mid-Markets qui unifie l'infrastructure informatique et de sécurité existante afin d'automatiser les pratiques fondamentales en matière de sécurité.",
+  "status": "Sans site internet"
+ },
+ {
+  "name": "V4HEALTH (M2CARE)",
+  "searchName": "M2care",
+  "kind": "Studio",
+  "studio": "V4HEALTH (M2CARE)",
+  "linkedinUrl": "https://www.linkedin.com/company/m2care/posts/?feedView=all",
+  "websiteUrl": "https://www.m2.care/",
+  "description": "Venture studio* Healthtech.",
+  "status": "Actif"
+ },
+ {
+  "name": "Therasonic",
+  "searchName": "TheraSonic",
+  "kind": "Startup",
+  "studio": "V4HEALTH (M2CARE)",
+  "linkedinUrl": "https://www.linkedin.com/company/therasonic/posts/?feedView=all",
+  "websiteUrl": "https://therasonic.com/",
+  "description": "révolutionner le traitement des maladies cérébrales en améliorant l'administration non invasive de médicaments au cerveau grâce à la technologie des ultrasons focalisés.",
+  "status": "Actif"
+ },
+ {
+  "name": "Previa Medical",
+  "searchName": "PREVIA MEDICAL",
+  "kind": "Startup",
+  "studio": "V4HEALTH (M2CARE)",
+  "linkedinUrl": "https://www.linkedin.com/company/previa-medical/posts/?feedView=all",
+  "websiteUrl": "https://www.previa-medical.com/",
+  "description": "Une intelligence artificielle capable de détecter les risques de complications chez les patients, compatible avec tous les principaux systèmes de dossiers médicaux électroniques (DME) utilisant le protocole FHIR",
+  "status": "Actif"
+ },
+ {
+  "name": "Rhovica Neuroimaging",
+  "searchName": "Rhovica Neuroimaging",
+  "kind": "Startup",
+  "studio": "V4HEALTH (M2CARE)",
+  "linkedinUrl": "https://www.linkedin.com/company/rhovica-neuroimaging-ag/posts/?feedView=all",
+  "websiteUrl": "https://rhovica.com/",
+  "description": "Améliorer de manière radicale la prise en charge d'urgence des patients présentant une augmentation de la pression intracrânienne afin de leur sauver la vie",
+  "status": "Actif"
+ },
+ {
+  "name": "Maculaser",
+  "searchName": "Maculaser",
+  "kind": "Startup",
+  "studio": "V4HEALTH (M2CARE)",
+  "linkedinUrl": "https://www.linkedin.com/company/maculaser/posts/?feedView=all",
+  "websiteUrl": "https://maculaser.com/",
+  "description": "technologies médicales destinées au traitement des maladies rétiniennes courantes",
+  "status": "Actif"
+ },
+ {
+  "name": "Pleioflow",
+  "searchName": "Pleioflow",
+  "kind": "Startup",
+  "studio": "V4HEALTH (M2CARE)",
+  "linkedinUrl": null,
+  "websiteUrl": null,
+  "description": "",
+  "status": "Sans site internet"
+ },
+ {
+  "name": "ARGOBIO",
+  "searchName": "Argobio",
+  "kind": "Studio",
+  "studio": "ARGOBIO",
+  "linkedinUrl": "https://www.linkedin.com/company/argobio/posts/?feedView=all",
+  "websiteUrl": "https://argobio.com/",
+  "description": "Transformer des innovations de pointe en entreprises biotechnologiques d'avant-garde",
+  "status": "Actif"
+ },
+ {
+  "name": "Laigo Bio",
+  "searchName": "Laigo Bio",
+  "kind": "Startup",
+  "studio": "ARGOBIO",
+  "linkedinUrl": "https://www.linkedin.com/company/laigobio/posts/?feedView=all",
+  "websiteUrl": null,
+  "description": "La plateforme SureTAC de Laigo permet le développement rapide de traitements visant à éliminer les protéines membranaires responsables de maladies.",
+  "status": "Sans site internet"
+ },
+ {
+  "name": "Kevad Bio",
+  "searchName": "Kevad Bio",
+  "kind": "Startup",
+  "studio": "ARGOBIO",
+  "linkedinUrl": null,
+  "websiteUrl": null,
+  "description": "",
+  "status": "Sans site internet"
+ },
+ {
+  "name": "Crucibles Therapeutics",
+  "searchName": "Crucible Therapeutics",
+  "kind": "Startup",
+  "studio": "ARGOBIO",
+  "linkedinUrl": "https://www.linkedin.com/company/crucible-tx/posts/?feedView=all",
+  "websiteUrl": "https://crucible-tx.com/",
+  "description": "Thérapies transformationnelles pour les maladies neurodégénératives",
+  "status": "Actif"
+ },
+ {
+  "name": "TemperBio",
+  "searchName": "Temper Bio",
+  "kind": "Startup",
+  "studio": "ARGOBIO",
+  "linkedinUrl": "https://www.linkedin.com/company/temperbio/posts/?feedView=all",
+  "websiteUrl": null,
+  "description": "Une approche novatrice pour traiter la neuroinflammation",
+  "status": "Sans site internet"
+ },
+ {
+  "name": "Enodia Therapeutics",
+  "searchName": "Enodia Therapeutics",
+  "kind": "Startup",
+  "studio": "ARGOBIO",
+  "linkedinUrl": "https://www.linkedin.com/company/enodiatx/posts/?feedView=all",
+  "websiteUrl": "https://www.enodiatx.com/",
+  "description": "Cibler la dégradation des protéines au stade de la synthèse",
+  "status": "Actif"
+ },
+ {
+  "name": "Inverna Therapeutics",
+  "searchName": "Inverna Therapeutics",
+  "kind": "Startup",
+  "studio": "ARGOBIO",
+  "linkedinUrl": "https://www.linkedin.com/company/inverna-tx/",
+  "websiteUrl": "https://www.invernatx.com/",
+  "description": "Ouvrir la voie aux thérapies à base d'ARN de précision",
+  "status": "Actif"
+ },
+ {
+  "name": "Thesian Bio",
+  "searchName": "Thesian Bio",
+  "kind": "Startup",
+  "studio": "ARGOBIO",
+  "linkedinUrl": "https://www.linkedin.com/company/thesianbio/",
+  "websiteUrl": "https://www.thesianbio.com/",
+  "description": "Renforcer le système immunitaire pour soigner le cancer et les maladies auto-immunes.",
+  "status": "Actif"
+ },
+ {
+  "name": "Elkedonia",
+  "searchName": "Elkedonia",
+  "kind": "Startup",
+  "studio": "ARGOBIO",
+  "linkedinUrl": "https://www.linkedin.com/company/elkedonia/?originalSubdomain=fr",
+  "websiteUrl": "https://elkedonia.com/",
+  "description": "mettre au point une nouvelle génération d'antidépresseurs à action rapide, très efficaces et sans danger",
+  "status": "Actif"
+ }
+]
