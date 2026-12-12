@@ -1,5 +1,367 @@
 [
  {
+  "company": "myriade technologies",
+  "studio": "QUATTROCENTO",
+  "publishedAt": "2026-12-12",
+  "detectedAt": "2026-12-12T14:22:56Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMUROVmtObC11NWRWWVdYZms4YXBnOHRMV1FPWXZzSWp5QURrTmE3Sk5XR2NqcXZTY1RHNUxRTHhYN2xrYm14bTVrcWlXallVREMwN1JtZE5lUlRSb2lCRzJkVFN5cWJLcjlWR1U3TWZlRVdfWG0wS1NTb2U1X1dYUE9NSVVEb0Jzc0hqallteUZleXZKWU83dkVNN1pza3d3Y1NiVXR5R2Y1OUpSMGJMZXF4aFo3YkhCanhkc2N3akR4VExkZmtz?oc=5",
+  "title": "Avrillé. Myriade propose un concert de Noël à l’église Saint-Gilles",
+  "executiveSummary": "Avrillé. Myriade propose un concert de Noël à l’église Saint-Gilles maville.com",
+  "summary": "Avrillé. Myriade propose un concert de Noël à l’église Saint-Gilles maville.com",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Juno",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-12",
+  "detectedAt": "2026-12-12T14:22:56Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNdGNETWptLWpNb2d1b2JEWnBoZFEyOGloanladlVucGpBSVZvbnhiSjYtWFZHWENMbmV3NDAtUFlqeVBLaUpWdEVoSVN3TjNhQXRkZjZyVlJQQQ?oc=5",
+  "title": "(D)Juno",
+  "executiveSummary": "(D)Juno Métropole Européenne de Lille (MEL)",
+  "summary": "(D)Juno Métropole Européenne de Lille (MEL)",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "La Ruche",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-12",
+  "detectedAt": "2026-12-12T14:22:56Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOb1RxQnVXdnVQbU5jMjdyemFjWlZTbXN5YlpKSGRLbzRrVUtCWWRrbmh6STltWWlmVUpydGpYSkEyMXkyNHlHZTlnRzVZc3dONnNTRUdRSTIwSTdwdjQ0SG92THJqTEJ1VGRhM3pGT19obzl6bS1Zb0dVdkdxaW03OQ?oc=5",
+  "title": "Soirée Karaoké Géant LA RUCHE Saucats – 20 mars 2027",
+  "executiveSummary": "Soirée Karaoké Géant LA RUCHE Saucats – 20 mars 2027 Unidivers",
+  "summary": "Soirée Karaoké Géant LA RUCHE Saucats – 20 mars 2027 Unidivers",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "La Ruche",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-12",
+  "detectedAt": "2026-12-12T14:22:56Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOblpQQ25FU0ZfdGtFd3UxMkVlWml2dnZQNVlKcUdKdkxvYjhvU1I4SFEyUzMyRUhla2Q2UjFRUlJxRzVWMWdzMmJ3Y0U1TTEyS3NCMDcteFYzOXZYbE5NWWJ5NWI3bmZsU21rWXZUQTRqSEsxRG1pckJzVGlFRGxkZDdLQk1wdGxJd2t2d0NaNjhEQ00?oc=5",
+  "title": "Spectacle Léon le libraire, marchand de rêves à Nantes, Théâtre La Ruche : billets, réservations, dates",
+  "executiveSummary": "Spectacle Léon le libraire, marchand de rêves à Nantes, Théâtre La Ruche : billets, réservations, dates jds.fr",
+  "summary": "Spectacle Léon le libraire, marchand de rêves à Nantes, Théâtre La Ruche : billets, réservations, dates jds.fr",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Vitesse (ex. Niagara)",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-12",
+  "detectedAt": "2026-12-12T14:22:56Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWWpqaF92cVZDRDRkWFF1RGkteURfY2ZPYVZQYkdjMjM4Z1Y0UkxZcFdUR0pEcTZXZFo0U3hNNjdxaWNzcmtpTklrbFI5NUl5Z2NQc1FCOFlIMHZZT3dxZ0lyZjl1NFFzQ1RWNHBVU2RycWxGckdVUWExUDQzY3JYUmZEMEdjSmhpalAwYWdTVmt3QQ?oc=5",
+  "title": "Pronostic Niagara IceDogs North Bay Battalion - OHL (13/12/2026)",
+  "executiveSummary": "Pronostic Niagara IceDogs North Bay Battalion - OHL (13/12/2026) Ruedesjoueurs.com",
+  "summary": "Pronostic Niagara IceDogs North Bay Battalion - OHL (13/12/2026) Ruedesjoueurs.com",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Vitesse (ex. Niagara)",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-12",
+  "detectedAt": "2026-12-12T14:22:56Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQanRndFFQN1BxWjJKZGJQRmxGRkJfQkQ2bFE3VlI3UWpOTjlocW83RmthTExpWnZFZ1ZyY0hQOGhwQnB0bTFMUmZ6ZHFGbmUzZXQxV3Jlcm52LTNWcl9aWEl1NXl3cWd3U2dKTnBZT054TGt0dUZ2RDBTOFhOZ1BNQS1ma2xFb25OZ05LZHpqSFRBZw?oc=5",
+  "title": "Pronostic live Brampton Steelheads Niagara IceDogs - OHL (12/12/2026)",
+  "executiveSummary": "Pronostic live Brampton Steelheads Niagara IceDogs - OHL (12/12/2026) Ruedesjoueurs.com",
+  "summary": "Pronostic live Brampton Steelheads Niagara IceDogs - OHL (12/12/2026) Ruedesjoueurs.com",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Prolong",
+  "studio": "IMAGINATION MACHINE 2",
+  "publishedAt": "2026-12-11",
+  "detectedAt": "2026-12-12T14:22:56Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUFJxNXBtV1ZNTDVZQ25QbTdfbTdQR3lRZzZ2N0RUQlZuUWw2VHFDNnZUZlhvLTBBRDNDaGhVSEFReUVTUU9EaVRrSnZwcTFkbFpHeFUweWE2NjNnbWlQQWtJdlNEWkRDUkF0dW8zRHdNNENYcWMzZW9aTXJsVEZWUmFHcGVXeXpzRmpva3UtNVd6UTlDSnk0a0xVYXdnOWtUbG9vaGRB?oc=5",
+  "title": "Mesures de substitution à nouveau prolongées pour Jessica Moretti",
+  "executiveSummary": "Mesures de substitution à nouveau prolongées pour Jessica Moretti blue News",
+  "summary": "Mesures de substitution à nouveau prolongées pour Jessica Moretti blue News",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Kompa",
+  "studio": "IMAGINATION MACHINE 2",
+  "publishedAt": "2026-12-11",
+  "detectedAt": "2026-12-12T14:22:56Z",
+  "highPriority": true,
+  "importance": 70,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSXBjVnRuSFVRQV9mS01VUXhJdzkxYU9GbkhvSHo0aVRpTHdkRWxjNmJVMWIzTzVSZy1nSU9XVmVwSGRsVDRIYnVpelFET1V5ckRrdWxCRjBfd1Jmem1vMkdhMFZoNWdsX3ZvSkFhSF9LSU5qM3hIX2NWOTJnbWc4N3lOaFI3U3B3c1ZNaWU0bElYeXpCRFdtU2xjei13R2ItYVpYS3V3OFBRZ203bEo2NHFGeVdGUFNtMHgyMGJ6TWE2bTFHeVE?oc=5",
+  "title": "BTP : Kompa lève 1,5 million pour libérer les artisans de la paperasse",
+  "executiveSummary": "BTP : Kompa lève 1,5 million pour libérer les artisans de la paperasse Placéco",
+  "summary": "BTP : Kompa lève 1,5 million pour libérer les artisans de la paperasse Placéco",
+  "categories": [
+   "Levée de fonds"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Motiv",
+  "studio": "IMAGINATION MACHINE 2",
+  "publishedAt": "2026-12-11",
+  "detectedAt": "2026-12-12T14:22:56Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVkRFeWpEa3lzaGNUS0xNUm9PdVBIUy1nRXJXMGp1UXBTNWxWc20tWmNUSnRfNmFDZmdRRnNVM0U2V1VjVGstUFVzTUxwZ3pGYkZjbGRYMEJOV01KNWJKMkNTZ1NnMkhJbHNFNGRGMDdKVVJObEpnU3BCaUNEVWdHNTVJZjU?oc=5",
+  "title": "Bout-du-Pont-de-Larn. Gym Motiv voit la vie en rose",
+  "executiveSummary": "Bout-du-Pont-de-Larn. Gym Motiv voit la vie en rose ladepeche.fr",
+  "summary": "Bout-du-Pont-de-Larn. Gym Motiv voit la vie en rose ladepeche.fr",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Fabriq",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-11",
+  "detectedAt": "2026-12-12T14:22:56Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPdmJITC1hSUpwZjJOYVhvUzc3TFdWQTZJQUR4MjNZd0lXWTg0VmpqOU1GV1V2YnpyeWhGdGU0aVhnZFI3bk9EYklRUlZSYjFuak0wcTRHUXFpNTZKWllpOVo1MXNmSDRVVW8ydG5kOGNSWG9oV0xaUW1rNjdPQ0JIRHJ4RzZ2TVRVNXU4RVZyRGptcnY4NWRJSXFxQWdkcm1waTNXamczaV8xVlVicTdlelpJT2dwSDlCdGFvLTc0SHZaWE43cThaSUpIZjk2SDMweXhlZTQ3eThPUndacWVmOHo1WWNsYnFVOHhIM3NHLXdZZ2NUZTZBNVBrVnRzeUVZQnBQUm92NUdlX18zaUlORVVPd0h5WXc?oc=5",
+  "title": "Clermont-Ferrand : la Compagnie de l'Insolite Fabriq réinvente \"Roméo et Juliette\" avec des artistes en situation de handicap",
+  "executiveSummary": "Clermont-Ferrand : la Compagnie de l'Insolite Fabriq réinvente \"Roméo et Juliette\" avec des artistes en situation de handicap La Montagne",
+  "summary": "Clermont-Ferrand : la Compagnie de l'Insolite Fabriq réinvente \"Roméo et Juliette\" avec des artistes en situation de handicap La Montagne",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Juno",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-11",
+  "detectedAt": "2026-12-12T14:22:56Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBEWjJ0OVBjeWFPQzJRZ2M0akJtS0VrbnlCa3diRTRzYUIyRHRQb0JlOWc4VFE5X2lNNnplUGliTWQ0VGxnQVJ1Q1BSV1ZqbzdqMGVqd18xTVo5ZXRzM1hkREFiNVRIUzN4VVBaRUlB?oc=5",
+  "title": "Villa Juno à Saint-Aubin-sur-Mer : un hébergement touristique accessible labellisé Tourisme et Handicap",
+  "executiveSummary": "Villa Juno à Saint-Aubin-sur-Mer : un hébergement touristique accessible labellisé Tourisme et Handicap https://horticulture-abadie-pyrenees.com/",
+  "summary": "Villa Juno à Saint-Aubin-sur-Mer : un hébergement touristique accessible labellisé Tourisme et Handicap https://horticulture-abadie-pyrenees.com/",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "La Ruche",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-11",
+  "detectedAt": "2026-12-12T14:22:56Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNWDhUT3FmNVVFUFRvU3IwNlc2ZENZUjBuZUgtWVhZRENFMGNWb0tNLWFBYy15a0x6TlFTSE1JS28zR21Nemt1UjQyMjM4VnVOY1NJZEVyUXlXM184aWtpOEQ0cUJrR0VnVHVkZE1RektIS1NSMUZPQ2dfMWZMNGN6Y3pOMURwRURfYmE0ZjhlTjFXVERIUlJvNVpOaERCZnRKbGROYVRCR1BqTHNPcE54VkhVT3U1YWVMVFVISkNuX21oLTNzRWdtb28tdENKV2xaUkRQMUdLSTJBaTFJVndGWTJB?oc=5",
+  "title": "Salaires de La Ruche: Gland débloque une somme importante et crée une cellule de crise",
+  "executiveSummary": "Salaires de La Ruche: Gland débloque une somme importante et crée une cellule de crise La Côte",
+  "summary": "Salaires de La Ruche: Gland débloque une somme importante et crée une cellule de crise La Côte",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "La Ruche",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-11",
+  "detectedAt": "2026-12-12T14:22:56Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZXdSZERwWldJaG8yRjUtbjI0SWVyenhYajR6ckN2RXVJczFaV2dWMnJlNXo3d3pMck5YaFdnZThmTUpwSWZRZHBVQW4yN2haYzRkSkJEVVJKcEh2MXFKU2VtUzRTNHFYZm92MG80UkZLX3VWMDA4WHdQbW11RXVubnktY1NZTW82N3JrN1JadHU0SUM2Z1o5dWVB?oc=5",
+  "title": "Il y aura de la haute voltige au Centre sportif La Ruche",
+  "executiveSummary": "Il y aura de la haute voltige au Centre sportif La Ruche Le Reflet du Lac",
+  "summary": "Il y aura de la haute voltige au Centre sportif La Ruche Le Reflet du Lac",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "La Ruche",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-11",
+  "detectedAt": "2026-12-12T14:22:56Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR2JzSHRGVjAxRVl0YzVRSmZLYlJlYkRTT0dfSmdQVWxBa21tcE02RDAxZ09FVHNRbllLQmxNdTdiOW13QVFzVXplY3RVNnBIOWhCTnJCU0JTeDJqMWNsS1JIN3JkSDVWM19uZGNmRVdvbkh5c2lybXZhZ1JwU0o0S0JhMUhZaUh4TjVJbE5xMk5rSkpRaGNv?oc=5",
+  "title": "La ruche de Ferizaj ne trouve aucun réconfort face aux voleurs",
+  "executiveSummary": "La ruche de Ferizaj ne trouve aucun réconfort face aux voleurs Bota Sot",
+  "summary": "La ruche de Ferizaj ne trouve aucun réconfort face aux voleurs Bota Sot",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "myriade technologies",
+  "studio": "QUATTROCENTO",
+  "publishedAt": "2026-12-10",
+  "detectedAt": "2026-12-12T14:22:56Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNV0huWVFLUnhWdWtSZHhRUEhHaWlhcGZHZ3lVX2xMeC1jQktST2MyT3N6UHhyX3JzemlzcHF3OXgzbmtfSDdrc0xHM0RqT0d6Z19NNGg4T1FvZDg5TDFDd2pha0R2clRYYUpjZWNsTjlPajFnVTlLZkU0NGJCand0TXhRdFJWTGlRQVU5TGNMdXdIMkktejJNV1Ewd1loYVYzUzlfaGw4OTNXZGFKeVpqbExOUjZtSXMzRHo4OG9UU1JyZGJBNHZfT1dqR2Vrb09zSmhfSmhpUVZJcmRVX0U4dE9FTXYySWpBQkpiU2I3RFFmNEdFc0tib2ZBVnhreXZKZnR4RlAzRWtFRkpJTVUtVld2enhGYW5CaDNjNA?oc=5",
+  "title": "Déambulation féerique, balades en calèche, jeux… Les commerçants proposent une myriade d’animations pour les fêtes de fin d’année à Bayeux",
+  "executiveSummary": "Déambulation féerique, balades en calèche, jeux… Les commerçants proposent une myriade d’animations pour les fêtes de fin d’année à Bayeux maville.com",
+  "summary": "Déambulation féerique, balades en calèche, jeux… Les commerçants proposent une myriade d’animations pour les fêtes de fin d’année à Bayeux maville.com",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Juno",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-10",
+  "detectedAt": "2026-12-12T14:22:56Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTmRUaUF2cHRPVlZmOVU5di00dnlJSGVYZjFNNnQwbFpmS3RIcHQ5TnN1eE9nNzBTNS1kTGl5TmNsVVNVNGN3YzlDSEV1VzZXQWJ1X2JxdzJLcHp1dXZOb1plc1ZKczFNc3JxNE55dk1qN0FmQ0xST2RyYk9odDNqVjZLY3c2VVNUSGVFQzk1SWhUdnhrcDloRXNjc0cwekN6SzNoUEFWb1pWU3l0T1BIVmJnVHNib0U1SmFXWmppdlVwS1dMZ0FRbHY4MzJ5aHlFTUFWa0xGWEMzMzRqMDdHQ3dJZ1JfWmZKY0tOLQ?oc=5",
+  "title": "Sac \"Altaï\" et mocassins \"Juno\", Vanessa Wu",
+  "executiveSummary": "Sac \"Altaï\" et mocassins \"Juno\", Vanessa Wu Journal des Femmes",
+  "summary": "Sac \"Altaï\" et mocassins \"Juno\", Vanessa Wu Journal des Femmes",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Juno",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-10",
+  "detectedAt": "2026-12-12T14:22:56Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNT0MtVVZVc1BCeks1TWtRVkdLZEZjbXBFZS1Uc1duZUpYbE1VbzZzSmJKM2VwVzNnbHlaSlUzbXRTbmZnTWJvZk9POFlsRlBXRmRDcktSckJ3YkNJYTZwM1E2UkVjanlFZy0yS0JXOEZZZDFwdzdjbjZxMjd2emhGWE9EbDZsV1liYUowT004MTFsMVN3UGhXRkpQZVgwbDdWLXNCa2FSbFA5b0xnSlIxUWNnYjl6M1JIMUxlbUMwY0FYR2c0V3ZGLVR2LVBSc1pMODBsdjY4SGR2TUJ3N3M3bGJ2X1ZkZDlLSzZpV05jSQ?oc=5",
+  "title": "Geo Exploration Ltd identifie 15 cibles d’exploration sur le projet Juno en Australie-Occidentale",
+  "executiveSummary": "Geo Exploration Ltd identifie 15 cibles d’exploration sur le projet Juno en Australie-Occidentale Zonebourse Suisse",
+  "summary": "Geo Exploration Ltd identifie 15 cibles d’exploration sur le projet Juno en Australie-Occidentale Zonebourse Suisse",
+  "categories": [
+   "ESG"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Vitesse (ex. Niagara)",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-10",
+  "detectedAt": "2026-12-12T14:22:56Z",
+  "highPriority": true,
+  "importance": 70,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQanZENDBCVnlqM3ZOdlNkNERwNGdRZ3dyNHNZczMxYjFTRFczbGNvejZMd2pCRk1wS0hwOF9Cdi1SMk1zOXJvMkVURi1aRkNjTTVxelk4UVBKSEpjbEhDTlpXd3FGbkZsY0xVWHdyazVzclptcEF0ZENyQ05SZUkxdFFDM005UDBxZ19XclZMYUk1VmpBZUZBOVRSWFNfX2lVZ1VUSWl2UWgwRmJPd19PRFJBOGNKbUpQLXV6ZWlkTnhWNkp0MDVR?oc=5",
+  "title": "Musk Credits Meta With “Niagara Falls Levels of Free Cash Flow.” Can It Fund Its AI Build Without Debt?",
+  "executiveSummary": "Musk Credits Meta With “Niagara Falls Levels of Free Cash Flow.” Can It Fund Its AI Build Without Debt? TIKR.com",
+  "summary": "Musk Credits Meta With “Niagara Falls Levels of Free Cash Flow.” Can It Fund Its AI Build Without Debt? TIKR.com",
+  "categories": [
+   "Levée de fonds",
+   "IA"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Vitesse (ex. Niagara)",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-10",
+  "detectedAt": "2026-12-12T14:22:56Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPbGRrQWxoQlVzX3I0Z3EwQkFNS3VjT0dpT3pSNmRSalh4R0hOYzM0VzA5UURCdVRXUXVfbHFqLW51b01NZWhYVEppTk1COTZvWnR6dEFvWWxfa3IzR1BzTFFNR0xuRFlXU1RSM0MxbjFGY2M5SDBqVGgyb25aS0t4Wm1vV2ltWDdRS3RtYVBVbjhXVUF6amx2VGZiR2U2alpYXzRyRk1EclE4Zmo3OFpHWDhXLTZrV2hJdFY5X1ludVNwNnRXV0Y3Qk8xdWZ1bWxLME5UNnd6bkZtN0JVeUZoNHUxQlRXMlJJbk5WNjhCYlJKTFh4UURlSjktWm4?oc=5",
+  "title": "Meet Niagara Health's French Language Services Team (avec traduction française)",
+  "executiveSummary": "Meet Niagara Health's French Language Services Team (avec traduction française) Niagara Health",
+  "summary": "Meet Niagara Health's French Language Services Team (avec traduction française) Niagara Health",
+  "categories": [
+   "Santé"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Vitesse (ex. Niagara)",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-10",
+  "detectedAt": "2026-12-12T14:22:56Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQQnBxQ0hCYl81Mkk4T2ZDYW8tVU5RQ0lJTTg1T2VoZ1BsYkFDSU91elRMdnFScWtOazgwTWp4ckRvYTU1THZxRndfV2IxLTFkWkN5djUtYVBlMk9LMWlZNlFySnpNdWNFYWctRnlXZ3VxQk1qNzhNRVl0OHdWM3hWWkR6XzdfVWFvMzRIcFJ0dU5SVWtVX0dTcHNmUGNHRjA5WTNOMldRNG1ZOVdiSE1RUnJ2dXhzLWRqdU1MZXhxUFlyYXdZT0JZOHpEeWZfWGtsdzVDMkRXYlVrSDVSOW1yMTFfaklXRGQ0TzVtMGdGcl9jMjRZVFpsSHBCbjBBZ3k3UGt5cDNqRlBDZlBOd2NDazU5dzRaSFFxUjNUZHBBMTQ3bFNwdU51ejg0WGFlU0ZDV0p5VEVOTQ?oc=5",
+  "title": "Elon Musk avertit que la crise de la dette liée à l’IA est « déjà là » alors que les neoclouds peinent à financer le développement des centres de données : « Si même Meta, qui a Niagara Falls… »",
+  "executiveSummary": "Elon Musk avertit que la crise de la dette liée à l’IA est « déjà là » alors que les neoclouds peinent à financer le développement des centres de données : « Si même Meta, qui a Niagara Falls… » Benzinga France",
+  "summary": "Elon Musk avertit que la crise de la dette liée à l’IA est « déjà là » alors que les neoclouds peinent à financer le développement des centres de données : « Si même Meta, qui a Niagara Falls… » Benzinga France",
+  "categories": [
+   "Data",
+   "Cloud"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
   "company": "Kraaft",
   "studio": "OSS VENTURES",
   "publishedAt": "2026-12-10",
@@ -58,6 +420,222 @@
    "formation",
    "contenu de marque"
   ]
+ },
+ {
+  "company": "Bliss ecospray",
+  "studio": "TECHNOFOUNDERS ET TFP",
+  "publishedAt": "2026-12-09",
+  "detectedAt": "2026-12-12T14:22:56Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQa2kxWkpNQTQ4WWhKYjZUZUl3WUZfaVRFY3pRaE1HQ1FTTlQyMzBva1VBYk1KeGozRGRLbm5qcGdzWnBZZGw3UmhVSUFKQU9hX3I2c3ZVZkhUYlhHTjg4OS1nZTc3QVhwMURrTkp4LUpWSFNBWFhZTC1QeTMyT2JETS1pNFlLWVg5d1diOWZR?oc=5",
+  "title": "Epernay : la pulvérisation ultra-ciblée de Bliss Ecospray",
+  "executiveSummary": "Epernay : la pulvérisation ultra-ciblée de Bliss Ecospray La Marne Viticole",
+  "summary": "Epernay : la pulvérisation ultra-ciblée de Bliss Ecospray La Marne Viticole",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Prolong",
+  "studio": "IMAGINATION MACHINE 2",
+  "publishedAt": "2026-12-09",
+  "detectedAt": "2026-12-12T14:22:56Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Ma2JKTUhtdXNCdWVZbzNZei1tRGtNd1dUUUxjd1hBMlVKcEtEdENaR0NiLWFQTDJrbnY5a2oxOWJhbzVad3ZGX2hELWxjMmI2Ukp2Y2U2WFM1eGluWjNOT2JFbWFJaUM2MG9KWjhIVWtydw?oc=5",
+  "title": "Vinicius Jr, le Real Madrid peut-il déjà regretter sa prolongation ?",
+  "executiveSummary": "Vinicius Jr, le Real Madrid peut-il déjà regretter sa prolongation ? Le Journal du Real",
+  "summary": "Vinicius Jr, le Real Madrid peut-il déjà regretter sa prolongation ? Le Journal du Real",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Go Play Fully (Outgoing)",
+  "studio": "IMAGINATION MACHINE 2",
+  "publishedAt": "2026-12-09",
+  "detectedAt": "2026-12-12T14:22:56Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSlozYmgzRDNyNnlPbmswS3d2TUxYSGhNUHp4OHFQTDFYMUVPT2xBVWhocW1BdjZSMktqSXJyZ3RwemlMNlpSaXdMbXBlcFd1cEpiMzFYMG1SZ3AwUk1NVi1aaGtyanMzM215bTQzWkVQME1XMWhXU1V1dHBVbk1xRHRnRmpOcnZlanZobWl0Ri1iZEZ5R0FwaktlN01jTUdtTjYyWUpySElwczBtRHY1WmphODdyNHdKY2JJeHI3ZUJncjEyYklFbXhnaUtxbk90VGc?oc=5",
+  "title": "U.S. in the grip of 'unsustainable fiscal situation,' outgoing CBO chief warns",
+  "executiveSummary": "U.S. in the grip of 'unsustainable fiscal situation,' outgoing CBO chief warns TradingView",
+  "summary": "U.S. in the grip of 'unsustainable fiscal situation,' outgoing CBO chief warns TradingView",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Holo",
+  "studio": "IMAGINATION MACHINE 2",
+  "publishedAt": "2026-12-09",
+  "detectedAt": "2026-12-12T14:22:56Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOb0w0bFhTVVFWYlhjbHpVdnE0Ny1UTnM4bnMtVUF6aUstd2o4MEtfZjBIYWZDdndfaXJ1b0RKcl9qWVpmc3QyNEF1UnNjRUhiY1h2ZXBkNjRDbmxFdHlFRUpHbVFMdGVMUm5LQWZPcEYyLVlrQWlXYXRWMVE?oc=5",
+  "title": "Immobilier: Holo, la proptech emirati s’implante à Casablanca",
+  "executiveSummary": "Immobilier: Holo, la proptech emirati s’implante à Casablanca H24info",
+  "summary": "Immobilier: Holo, la proptech emirati s’implante à Casablanca H24info",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Holo",
+  "studio": "IMAGINATION MACHINE 2",
+  "publishedAt": "2026-12-09",
+  "detectedAt": "2026-12-12T14:22:56Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYW1XT21FRnlVRmRTRHRiNGpsMTNac0UxRU0zeVZJMG16a3EyRjFrVktSWXRIYUFGY0hYOFoxSXpXUzVhQlZIYVJ6SkdWZWNicmlLdTFWWHN6QWVfRFJqbTRYRVpKVE1tUTBHZGNvTVhFak1vSXQ0eG1MSy0yRWJ3anR30gGKAUFVX3lxTE1NSGttMEs3c0g4bEg0YjdVOG1IZFkxN2p3eWphRmV1N2NGVVByWENDVzVsTzNqaXN4NkVKaGhZa2s5alEzbkw0V0hVMFpXU0Q1OTBydG0yenBSNnBNQXpKN2lnclZUdjZ0MHpwS0JIT0sxQ210cTRGblVLUDV5T3J6YW9kbkNuN19JUQ?oc=5",
+  "title": "Holo choisit le Maroc comme troisième marché",
+  "executiveSummary": "Holo choisit le Maroc comme troisième marché Consonews",
+  "summary": "Holo choisit le Maroc comme troisième marché Consonews",
+  "categories": [
+   "Nouveau client"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Biom Innov",
+  "studio": "AGRILIFE STUDIO",
+  "publishedAt": "2026-12-09",
+  "detectedAt": "2026-12-12T14:22:56Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOWdQN1ZOMDc5M2htbFVoRllKLXMtNzRvWWFiZlhxRENJdVVZZHBhS2kzdFRWUkljN1VyNjAwM3h5amtCUXRNQkJVSFRSTFhub1ZnOWRnX3NBN2l1NUdIZmVtRERLNmtMT2p1cjFkZUhYaUo5ZnF5NmRzTnVtSzVBS2JEMDNiUTN0cHFHRmc3WEdXTldFTVBlUnJWR2FST3F0OURvOU95UVpoVG41cVhaV3YxUVhVZw?oc=5",
+  "title": "Biom InnoV : protéger les cultures autrement, sans renoncer à la performance",
+  "executiveSummary": "Biom InnoV : protéger les cultures autrement, sans renoncer à la performance Le Figaro",
+  "summary": "Biom InnoV : protéger les cultures autrement, sans renoncer à la performance Le Figaro",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Motiv",
+  "studio": "IMAGINATION MACHINE 2",
+  "publishedAt": "2026-12-08",
+  "detectedAt": "2026-12-12T14:22:56Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdlNJY1BGczdxLU96NUdnLW1uTXNMNDc0eF84c0lpY09ib0o0dG9QN3llME5nUi1mTWJmM3VvNkNuWEY4SHZNR3VNRUVRN2E0OEZOZjZyTWVpd1JsUXFDV2N4bFNTaHVIclFXTzBtcWFQaTBCRGd0TlQwaXVGb0FMRDgwVlJlZDFsTGw2bzJIY3RpckFBd3VtVDAtWDNPa0lyRXpQREl4SThKWmtfcWpCYzV3TDNzMWVOMXVidXpjaE1tN0h6?oc=5",
+  "title": "Kulenoviq kritikon fushën: Kujtimi i ndeshjes në Prishtinë, një motiv shtesë!",
+  "executiveSummary": "Kulenoviq kritikon fushën: Kujtimi i ndeshjes në Prishtinë, një motiv shtesë! Bota Sot",
+  "summary": "Kulenoviq kritikon fushën: Kujtimi i ndeshjes në Prishtinë, një motiv shtesë! Bota Sot",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Holo",
+  "studio": "IMAGINATION MACHINE 2",
+  "publishedAt": "2026-12-08",
+  "detectedAt": "2026-12-12T14:22:56Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TTm9iS1ZQYmxNZnhGd0QyRnpUYlNTSTVvN1ZmVmoxWUV1UF9ldDJaQW1qNFUwU040WmdORlNWQ25uNDZLbjkxcjJ1bV9PUm96d2VPSFlGTk5SSVhvN29zNVo0cm9CZC15bVRQSlZPNjRPbjZzcGFN?oc=5",
+  "title": "Immobilier : La proptech Holo arrive au Maroc",
+  "executiveSummary": "Immobilier : La proptech Holo arrive au Maroc la vérité",
+  "summary": "Immobilier : La proptech Holo arrive au Maroc la vérité",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Holo",
+  "studio": "IMAGINATION MACHINE 2",
+  "publishedAt": "2026-12-08",
+  "detectedAt": "2026-12-12T14:22:56Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUGJpWDBhdGZQU3dYQ2kwZDBNc3NPbHVnWnBCNTJpcTlTUzFmZ0FGbUc1bHVKTDIxYzRkRnI0aW04amxyWlV3OGwyTTlZeEZxdU9CZV9MZkNGWlR2U214cDlHSklLNzdJdDZJNDdsYnVyZjhkLThpdzRqT0dvajBjQlVlT25RQU9aZ1BqajRhaklIZ1dUTHdMLTZGb3NhY0ZPYjZtTUV5SFprSHJFbkZLSE5vX2JhN3VvdVhPOQ?oc=5",
+  "title": "Immobilier : la plateforme Holo s'installe au Maroc pour simplifier l'achat d'un logement",
+  "executiveSummary": "Immobilier : la plateforme Holo s'installe au Maroc pour simplifier l'achat d'un logement Maroc Hebdo",
+  "summary": "Immobilier : la plateforme Holo s'installe au Maroc pour simplifier l'achat d'un logement Maroc Hebdo",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Holo",
+  "studio": "IMAGINATION MACHINE 2",
+  "publishedAt": "2026-12-08",
+  "detectedAt": "2026-12-12T14:22:56Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNckQwSXNjSmMycVAzb2plZGhoLWtqbVhhZU9KOTcxVENLUGsyZXllc3otbjRlcVVsLXhnb21EZkw1WlVNVGpuQWZVTUhtejhFVlppMEVSalgzZGVtVEFQLUlWdGNOdzltelk3TnFwLU1aSy1uQVEwNUFBc3lKdGdLTjE1WC1qcTNteUdnSWdPdU56VTBiT3g5d0VFdjRNd21pR1FNaE5TT3lKZnp0UlltMS0xcFZQUmxqMWx3di04ak5rQdIBVkFVX3lxTE9MdEhvalNXS2gyZGtCTXJVSE1rNmhiOUpSLURLTzJmN25GVEs1S2ZqTHh4c0hiZ2VBdEQyZnJyOEdjVW5wLVp2OGE0elJhblhsM2dFRW1n?oc=5",
+  "title": "Immobilier. Holo investit le marché marocain avec un modèle digital intégré | L'observateur",
+  "executiveSummary": "Immobilier. Holo investit le marché marocain avec un modèle digital intégré | L'observateur L'observateur",
+  "summary": "Immobilier. Holo investit le marché marocain avec un modèle digital intégré | L'observateur L'observateur",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Bluefins",
+  "studio": "4ELEMENTS FUND 1",
+  "publishedAt": "2026-12-08",
+  "detectedAt": "2026-12-12T14:22:56Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOUQwLTFpNTFuYnFNZFVrTk5xUHIzdFllSHNiMWduQllaSUJPelY2VFlOUjBWSlhDLXd2ZHA3NkxoUE1EQkxyQm5MRnpGd3dXQW5xTEJBTlhPbDYzTnlDQnRPWEZsbXdFTU1TejRhS1BKQkpjZFJ3Z3M1OGZZN1VXakVNb2QtUkI4Sy0ya2JhZzM4ek1jNTBwenl6SHVoQ043WUctejNOc2UwVHZlUjJpbQ?oc=5",
+  "title": "Lomar mise sur la technologie de foil de propulsion de Bluefins",
+  "executiveSummary": "Lomar mise sur la technologie de foil de propulsion de Bluefins Mer et Marine",
+  "summary": "Lomar mise sur la technologie de foil de propulsion de Bluefins Mer et Marine",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Juno",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-08",
+  "detectedAt": "2026-12-12T14:22:56Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeElBVlFZYlo2aE5yQVIyWG1kMXhXUWV0SEJ3SDV0NFdyWFAxd0VmLVhWU3NiQUdxODlSZGxQMzFPTHBDOXViV0Y1ZWRlbTdvRVdSQ3FtM2c2SW9Kb2R4b0E0TTE3cDZMX0xTOFhMOW9ZSUNVSkhiZEE5Zk9vS2x1WnNB?oc=5",
+  "title": "INTERVIEW - (D)Juno : (D)iva mode d'emploi",
+  "executiveSummary": "INTERVIEW - (D)Juno : (D)iva mode d'emploi Mosaïque Magazine",
+  "summary": "INTERVIEW - (D)Juno : (D)iva mode d'emploi Mosaïque Magazine",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
  },
  {
   "company": "Harven",
@@ -182,6 +760,42 @@
   ]
  },
  {
+  "company": "Blic",
+  "studio": "KANOPEE",
+  "publishedAt": "2026-12-07",
+  "detectedAt": "2026-12-12T14:22:56Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTTFwaXllMnQyLUd4OGw5WHFmc0dSc3ZYR2ItTm4tdGthckNaSWoxaXAwaERnUUk5a1M4T2U3dTVjY20wbExCcXJhamhOek05bVFlUlpfOGVQQkRURkhFRkl6MVZYYzdhUDhzajR1MTU3cXBDdnU2ZVZhc0FlOGxVYkxUcDNZQTN1THhFVWt4a09sY1BWNjlWMXlYVTBkWFQtU2JZS1UtTmVWMU9xWnZVSGsycWFnNGVqSHh6d2ZtanROTEE?oc=5",
+  "title": "Milena Kačavenda : possible retour dans Elita 10 selon Blic",
+  "executiveSummary": "Milena Kačavenda : possible retour dans Elita 10 selon Blic KarloBag.eu",
+  "summary": "Milena Kačavenda : possible retour dans Elita 10 selon Blic KarloBag.eu",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Fabriq",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-07",
+  "detectedAt": "2026-12-12T14:22:56Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Blog",
+  "url": "https://fabriq.tech/2026/12/07/logiciel-de-pilotage-de-la-performance-en-usine/",
+  "title": "Logiciel pilotage performance usine : comment choisir le bon outil",
+  "executiveSummary": "L'essentiel en 5 points-clés Afficher ne suffit pas : un KPI sur un écran ne déclenche aucune action. Le pilotage commence quand un écart devient une action suivie. Cinq catégories d'outils : BI, MES, GMAO, gestion de tâches généraliste et ",
+  "summary": "L'essentiel en 5 points-clés Afficher ne suffit pas : un KPI sur un écran ne déclenche aucune action. Le pilotage commence quand un écart devient une action suivie. Cinq catégories d'outils : BI, MES, GMAO, gestion de tâches généraliste et Connected Workforce Solutions. Chacune couvre un besoin précis. Le pilotage quotidien reste souvent sans outil : la plupart des usines possèdent un MES et de la BI, mais pas de quoi animer les rituels terrain. Huit critères pour choisir : adoption terrain, adaptabilité, escalade, suivi des actions, vision multi-site, intégrations, délai de déploiement et ROI",
+  "categories": [
+   "Industrie"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
   "company": "Go Play Fully (Outgoing)",
   "studio": "IMAGINATION MACHINE 2",
   "publishedAt": "2026-12-07",
@@ -209,6 +823,61 @@
    "IA",
    "expériences"
   ]
+ },
+ {
+  "company": "alvéole",
+  "studio": "QUATTROCENTO",
+  "publishedAt": "2026-12-06",
+  "detectedAt": "2026-12-12T14:22:56Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTThBN2pXd21uWC1zbnUxU3pNeExSbzFwQ1JFODBLY3JCd1NFRmJ2bjdVWVFJZDh5TDJBakJweFJ5RFB3cFBZVU9oaTI3TEFWM0VKRVVTajA4TEVMaWJHZERmdGZvcC1HUkgtdTFPVDlKNGM2dUloR19MT2VhZGs4ZWdFVFBiZkZ5VHVWQmd5M1Y0S2JGczBmMnA3NmtwMDNzZC1DeGNvM3BVRENqZUhMWkpJY2o?oc=5",
+  "title": "Mer, terre, corps… L’alvéole",
+  "executiveSummary": "Mer, terre, corps… L’alvéole L'Opinion",
+  "summary": "Mer, terre, corps… L’alvéole L'Opinion",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "KANOPEE",
+  "studio": "KANOPEE",
+  "publishedAt": "2026-12-06",
+  "detectedAt": "2026-12-12T14:22:56Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcTRJTTZiVmJ2RHBBYW00RHpVU213Q2preWJLUkxLdW5UeWdkVlBjZUwzNTNsbkVZNmJNRHBXSzlkQlBndXZxVzR4Y2IwTFl3cW5FSFhDYUpsZzdoTzVacGo5TnRNMVV0N1lraTBYRmgzbmZDRmRpT0lwV2dpRWg0Si15XzBBMVNJNTB3UTFxUk5xMEJK?oc=5",
+  "title": "La Possession : La Kanopée à l’heure des fêtes de fin d’année (PHOTOS-VIDEO)",
+  "executiveSummary": "La Possession : La Kanopée à l’heure des fêtes de fin d’année (PHOTOS-VIDEO) Free Dom",
+  "summary": "La Possession : La Kanopée à l’heure des fêtes de fin d’année (PHOTOS-VIDEO) Free Dom",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Fabriq",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-06",
+  "detectedAt": "2026-12-12T14:22:56Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Blog",
+  "url": "https://fabriq.tech/2026/12/06/agentic-ci-etes-vous-prets/",
+  "title": "Agentic CI : la question n’est pas « quand », mais « êtes-vous prêts ? »",
+  "executiveSummary": "Ce n'est pas le modèle d'IA qui fera la différence dans vos usines, mais la solidité de vos rituels : tier meetings tenus, actions suivies, problèmes qualifiés. C'est la conviction que nous défendons chez fabriq, et ce que montre cette jour",
+  "summary": "Ce n'est pas le modèle d'IA qui fera la différence dans vos usines, mais la solidité de vos rituels : tier meetings tenus, actions suivies, problèmes qualifiés. C'est la conviction que nous défendons chez fabriq, et ce que montre cette journée type d'une équipe terrain. Il est 5 h 40. Le superviseur de l'équipe du matin arrive vingt minutes avant ses opérateurs. Il ouvre le rapport de nuit, parcourt les tickets ouverts, relance un technicien de maintenance qui n'a pas clôturé son intervention de la veille, cherche si la dérive de cadence du poste 4 s'est déjà produite la semaine dernière. Il r",
+  "categories": [
+   "Lancement produit",
+   "Industrie"
+  ],
+  "keyPoints": [],
+  "keywords": []
  },
  {
   "company": "Mercateam",
@@ -301,6 +970,24 @@
    "SureTAC",
    "dégradation de protéines"
   ]
+ },
+ {
+  "company": "myriade technologies",
+  "studio": "QUATTROCENTO",
+  "publishedAt": "2026-12-04",
+  "detectedAt": "2026-12-12T14:22:56Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVzRkR0pWWW1qcjgxVUpEYjdlc3hMMVYzZ0U2Y25WZFhNUzV3SmdEVUN5ZERQWTRBT1NXSzAyTkpOaXQtcWFMTDNUSzhZVFlDNjNRNDF3bW5IMWpyZng4NUxVNlE4ZDJKZnlfVjdLSUk1ZTdIM05ybjJSUVlIejZGcG5wWU1TdllNVEVsdjFURFQ1R05MNGhOWE1ncEtiamZCRjBUYzBiMkJXQ0U?oc=5",
+  "title": "Avrillé. Quand le chœur Myriade invite au voyage",
+  "executiveSummary": "Avrillé. Quand le chœur Myriade invite au voyage maville.com",
+  "summary": "Avrillé. Quand le chœur Myriade invite au voyage maville.com",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
  },
  {
   "company": "Fabriq",
@@ -483,6 +1170,24 @@
   ]
  },
  {
+  "company": "myriade technologies",
+  "studio": "QUATTROCENTO",
+  "publishedAt": "2026-12-02",
+  "detectedAt": "2026-12-12T14:22:56Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPQnE4QkpBY0trQ25kU2RPcm1hdkxpMk84ZVlKaUdZeENSMnpsdDdOSm9DNWxURk1PMDN5NGJfbl9UUDJ1QzA0VUNwRnUwTUp6NXpJbi1ra2V5bFF3bWlZREpzWjZqZW1RM2c1SVg3Y1BYRzAtZW10bkZjbTlIdmo1Q2lwTG1QU1VOa1RtLVcwbVVMeGl2czU2Q1ItMVpiTFY4OUdNMWNqOVNJcUVfcUZVYzI1Ymd4QVp4UUxHWmE2V2s4TF8tMFBLTFpHOHZrTDJqWi1xNExmVFRZMW1UYVNSa2FyTHhuSU1URVN3YUt6RWprMlFmUHQ3RXQyYnF1aWhacF9fV0FINS1lQQ?oc=5",
+  "title": "Saint-Léger-de-Linières. Pour Noël, le Chœur Myriade invite au voyage",
+  "executiveSummary": "Saint-Léger-de-Linières. Pour Noël, le Chœur Myriade invite au voyage Ouest-France",
+  "summary": "Saint-Léger-de-Linières. Pour Noël, le Chœur Myriade invite au voyage Ouest-France",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
   "company": "Sylvabot (Les Fermes Debout, ex NeoFarm)",
   "studio": "TECHNOFOUNDERS ET TFP",
   "publishedAt": "2026-12-02",
@@ -510,6 +1215,97 @@
    "opposition",
    "maraîchage bio"
   ]
+ },
+ {
+  "company": "Docouvex (Keepeo)",
+  "studio": "KANOPEE",
+  "publishedAt": "2026-12-01",
+  "detectedAt": "2026-12-12T14:22:56Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Blog",
+  "url": "https://keepeo.fr/blog/3/donnees-batiment-l-importante-croissance-dans-le-secteur-de-la-construction",
+  "title": "Données bâtiment : l’importante croissance dans le secteur de la construction",
+  "executiveSummary": "Avec l’évolution des technologies et la digitalisation dans le secteur de la construction, la gestion du parc immobilier repose désormais sur une exploitation fine des données bâtimentaires. Ces données, issues du parc bâti existant, des ou",
+  "summary": "Avec l’évolution des technologies et la digitalisation dans le secteur de la construction, la gestion du parc immobilier repose désormais sur une exploitation fine des données bâtimentaires. Ces données, issues du parc bâti existant, des outils numériques, des bases de données nationales et des systèmes connectés, deviennent un socle stratégique pour optimiser la performance, la rénovation énergétique et l’efficacité opérationnelle des bâtiments.",
+  "categories": [
+   "Data"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Docouvex (Keepeo)",
+  "studio": "KANOPEE",
+  "publishedAt": "2026-12-01",
+  "detectedAt": "2026-12-12T14:22:56Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Blog",
+  "url": "https://keepeo.fr/blog/49/compte-rendu-de-chantier-explications-et-bonnes-pratiques",
+  "title": "Compte rendu de chantier : Explications et bonnes pratiques",
+  "executiveSummary": "Manque de suivi, incompréhensions entre intervenants, retards dans le planning ou contestations entre entreprises… Dans le secteur de la construction, un chantier mal documenté peut rapidement compliquer la gestion de projet.",
+  "summary": "Manque de suivi, incompréhensions entre intervenants, retards dans le planning ou contestations entre entreprises… Dans le secteur de la construction, un chantier mal documenté peut rapidement compliquer la gestion de projet.",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Docouvex (Keepeo)",
+  "studio": "KANOPEE",
+  "publishedAt": "2026-12-01",
+  "detectedAt": "2026-12-12T14:22:56Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Blog",
+  "url": "https://keepeo.fr/blog/30/la-digitalisation-dans-le-btp-un-reel-enjeu-pour-les-entreprises",
+  "title": "La digitalisation dans le BTP : un réel enjeu pour les entreprises",
+  "executiveSummary": "Les outils digitaux pénètrent tous les univers professionnels. À tel point que la digitalisation des entreprises représente aujourd’hui des enjeux économiques, organisationnels et d’image considérables, et cela ne fait pas exception dans le",
+  "summary": "Les outils digitaux pénètrent tous les univers professionnels. À tel point que la digitalisation des entreprises représente aujourd’hui des enjeux économiques, organisationnels et d’image considérables, et cela ne fait pas exception dans le monde du BTP. Or, si certaines entreprises du BTP ont déjà démarré leur transformation digitale, d’autres accumulent du retard, ce qui pourrait à terme leur coûter cher.",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Docouvex (Keepeo)",
+  "studio": "KANOPEE",
+  "publishedAt": "2026-12-01",
+  "detectedAt": "2026-12-12T14:22:56Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Blog",
+  "url": "https://keepeo.fr/blog/36/acteurs-du-btp-decouvrez-cinq-outils-digitaux-pour-faciliter-votre-quotidien",
+  "title": "Acteurs du BTP : découvrez cinq outils digitaux pour faciliter votre quotidien",
+  "executiveSummary": "Les outils digitaux pénètrent tous les univers professionnels et le secteur du BTP ne fait pas exception. En effet, grâce à pléthore d’outils qui viennent simplifier le travail de tous les acteurs du bâtiment (entreprise réalisatrice, maîtr",
+  "summary": "Les outils digitaux pénètrent tous les univers professionnels et le secteur du BTP ne fait pas exception. En effet, grâce à pléthore d’outils qui viennent simplifier le travail de tous les acteurs du bâtiment (entreprise réalisatrice, maître d’œuvre, exploitant…), le BTP et le digital font désormais bon ménage.",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Docouvex (Keepeo)",
+  "studio": "KANOPEE",
+  "publishedAt": "2026-12-01",
+  "detectedAt": "2026-12-12T14:22:56Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Blog",
+  "url": "https://keepeo.fr/blog/62/saas-btp-avantages-fonctionnalites-et-guide-pour-bien-choisir",
+  "title": "SaaS BTP : avantages, fonctionnalités et guide pour bien choisir",
+  "executiveSummary": "Le SaaS BTP (Software as a Service) désigne un logiciel SaaS accessible en ligne, conçu pour répondre aux besoins spécifiques du secteur du bâtiment et des travaux publics. Ces solutions permettent aux professionnels de piloter leurs chanti",
+  "summary": "Le SaaS BTP (Software as a Service) désigne un logiciel SaaS accessible en ligne, conçu pour répondre aux besoins spécifiques du secteur du bâtiment et des travaux publics. Ces solutions permettent aux professionnels de piloter leurs chantiers, leurs documents, leurs coûts, leurs équipes et leurs processus depuis une plateforme cloud sécurisée.",
+  "categories": [
+   "Nouvelle fonctionnalité",
+   "Cloud"
+  ],
+  "keyPoints": [],
+  "keywords": []
  },
  {
   "company": "Harven",
@@ -576,6 +1372,24 @@
    "flux de visiteurs",
    "centres commerciaux"
   ]
+ },
+ {
+  "company": "myriade technologies",
+  "studio": "QUATTROCENTO",
+  "publishedAt": "2026-11-30",
+  "detectedAt": "2026-12-12T14:22:56Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNYWRrMzBwVngtR1N0MmtKa0Zpb1hKYmYwTVdhWV9ZWHRyQWtPSF95MHNDeXVJTTJ1VEVXVG1XanhIeDRSM2pjclFkT1pVSnZTMGpJem00d3QzYjJMS212WmxlSFhxYlBFUWVITlNtdzl2aHlUcWM0cWw0dzVsZERBaGNmQ0JLNWd5Y013ZmFMdzBITFpkSktKekViUlZvVnZwbURPSWNYOGI1RFV0VXFHLWg0d2lseHdSLUFWdTl1WDRiU2FtRDY2Y3lLdHV1eDNWbi1kVVBKMzFXbTE3d3ZTTGtPNDFGTmVUSHYwZGRJbTRGZk13bGZ2Rm8tNzJpd1NGd0hOREprRDFpT1JMc214bktqRGFpT0x3MkNVaGVDZURCbmtf?oc=5",
+  "title": "Saint-Léger-de-Linières. Le chœur Myriade chante Noël dimanche 6 décembre, Espace Galilée",
+  "executiveSummary": "Saint-Léger-de-Linières. Le chœur Myriade chante Noël dimanche 6 décembre, Espace Galilée Ouest-France",
+  "summary": "Saint-Léger-de-Linières. Le chœur Myriade chante Noël dimanche 6 décembre, Espace Galilée Ouest-France",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
  },
  {
   "company": "Kraaft",
