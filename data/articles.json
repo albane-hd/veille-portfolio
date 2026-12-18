@@ -1,5 +1,311 @@
 [
  {
+  "company": "La Ruche",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-18",
+  "detectedAt": "2026-12-18T05:38:40Z",
+  "highPriority": true,
+  "importance": 70,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPY2M1S21vT3NFUTJSZkZQV0xNQmRRekFobWhybVY1NVpaaE1iU2x6R24wNGRla3lFUTNCa3JFdXlQemlVVHVWMUF3c2FTMTZnbFlSM3B6dEpSQlVJOWJ6ZzgxMkVOcHVpSzZkeHNmN0c2RnBFNklhWXByb2pNQXdwRDBGMFVwTWhwSllWZXJHVG85TVIxNGMxNFZ3U3dCYktHeUdUSGQ1OTZMb29zMzhTa1JOVFFyYmhINVE?oc=5",
+  "title": "Les élèves plongent au cœur de la ruche grâce à la réalité virtuelle",
+  "executiveSummary": "Les élèves plongent au cœur de la ruche grâce à la réalité virtuelle ladepeche.fr",
+  "summary": "Les élèves plongent au cœur de la ruche grâce à la réalité virtuelle ladepeche.fr",
+  "categories": [
+   "Levée de fonds"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Blic",
+  "studio": "KANOPEE",
+  "publishedAt": "2026-12-17",
+  "detectedAt": "2026-12-18T05:38:40Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRk5GemdWeG9Ccnl4TVUtT0dlSVlmUGJMSDRzV2hZSzlYTDhGYUszb1oxRjVTVUJhNHMxTXVZdXJFM0NIanJCbEpqeWJ4OG0xZnlKYWwzVGI1SjlJS0lrbDVQTWxtaGZrRjZneGVtWE0ydnA1LWE0M294MlJsVWZUNzhaT185MEtPYzNoNTVmRDFla3huX2JBbDJiOGZxUTA?oc=5",
+  "title": "Le Blic déplore le doublement du taux de TVA applicable à Canal+",
+  "executiveSummary": "Le Blic déplore le doublement du taux de TVA applicable à Canal+ Ecran total",
+  "summary": "Le Blic déplore le doublement du taux de TVA applicable à Canal+ Ecran total",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Juno",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-17",
+  "detectedAt": "2026-12-18T05:38:40Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQ0libkpMSU1Zd2NYMmVGb2h0enUzUVFtS1h2Y09RZ21nbjREYmVmYzZxbXA4Z2ZCc1NLejVRRTB4OExFYWNxVW9tZmdjaDRiQVBvcTVuWl81dWZtcWhhd1pQc3ZUcGIwcnExVFJ0QWNqSEw2TWsyLVRrRlhsM1E4YmVldzNXZVltTXVPaUIxaUdRRURVSVJXNlFhUEFwdzY0YVkzMzRXSkQ1Rkt4cFFVSjg4Smx6Zk9aakRmSWVTOUFmbGgzMDAtUQ?oc=5",
+  "title": "Granville. Un apéro concert country et folk à l'hôtel Mercure avec Les fils de Juno",
+  "executiveSummary": "Granville. Un apéro concert country et folk à l'hôtel Mercure avec Les fils de Juno lamanchelibre.fr",
+  "summary": "Granville. Un apéro concert country et folk à l'hôtel Mercure avec Les fils de Juno lamanchelibre.fr",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Juno",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-17",
+  "detectedAt": "2026-12-18T05:38:40Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQWtacHhxbXBOVWI0WnMtYU5BUTNwREpLNmp0ajBVb2oxOW52M3h2X0pUaENzWnZqbFZEWTJaUUxlR0JPQU5Jd0EyQTBEck5uOG82T2dFQ0hrRlVGbWpDbXA3dUxtMjQzbkUzUFdieTktV0hXeXlrTUJ1TGd0STdkSHpNVUNFWnpoRjYwT3dHSS1odGIwdk5zR01nczBxU1ZjM1B4bHFCUE95V3NabC1Rckh5OUlaRExTN3FKMm9CT1RBaWVFVFEwSlVwOFZmQkVtakJhZUtrNmhzSlBVcEp4MWV2RXlqMFJPUTUw?oc=5",
+  "title": "Expo, décor, marche aux lampions... C'est aussi Noël au centre Juno Beach à Courseulles-sur-Mer",
+  "executiveSummary": "Expo, décor, marche aux lampions... C'est aussi Noël au centre Juno Beach à Courseulles-sur-Mer Actu.fr",
+  "summary": "Expo, décor, marche aux lampions... C'est aussi Noël au centre Juno Beach à Courseulles-sur-Mer Actu.fr",
+  "categories": [
+   "ESG"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "La Ruche",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-17",
+  "detectedAt": "2026-12-18T05:38:40Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOc2RXSUsweDNXbkNLaE1hcEw0ekVoVDFxYmJBRlJrZ0RsblRJeXJvdDAyeXNqOHlzcGI5RHlxSktGaTJ2WjFJcDVJWnZIdVc0cWpTRFhhREpuOWMzVzNKOTdtbXZfUHhmTVhWMXVMTkN0dm9iSUZKazRFNVYxWnFDVVdB?oc=5",
+  "title": "Wamen : la reine de la ruche se dévoile",
+  "executiveSummary": "Wamen : la reine de la ruche se dévoile Red Bull",
+  "summary": "Wamen : la reine de la ruche se dévoile Red Bull",
+  "categories": [
+   "Lancement produit"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "La Ruche",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-17",
+  "detectedAt": "2026-12-18T05:38:40Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWFQtY0xXSUxJTGRmcXZCeVBoOEpfeTMxMjRWOTFYQlBVSGprU3IyX3pHNExqa0liLVh0M0tJc3JMWVZXVExLVEx0aElfRXMxcDJLREg2T2lkRkNqNW0tNzdsUU1rQ0pBTkFHUUtLWG93RkE4d054OFBmdml0SzlTSWtvb1Z3azlvRnA5MTd5ejU3d1lDTl81T0VKWnV4QUZqY2wzbi14YWRVUQ?oc=5",
+  "title": "Strasbourg. À La Ruche 35, un marché solidaire aux airs d’atelier de Noël",
+  "executiveSummary": "Strasbourg. À La Ruche 35, un marché solidaire aux airs d’atelier de Noël Les Dernières Nouvelles d'Alsace",
+  "summary": "Strasbourg. À La Ruche 35, un marché solidaire aux airs d’atelier de Noël Les Dernières Nouvelles d'Alsace",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Vitesse (ex. Niagara)",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-17",
+  "detectedAt": "2026-12-18T05:38:40Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc1JvTVJlTHVsNUNxOHVDakpWY2ZmNDhpOUN6b2hwWEZjdG05aUxJQkpKU1FNMVgxRVlZRklJb2pfUkZqclk3cjB3WlJ6RWR3OHZfVVRRNVhaMVhXUFdtamZzVnEyYnlIdnk0T2VVRHpuS1NRcnE4bGNZT0Iyd0pPZEdvS2tSV1FCOU5wb3dtbDduRzdK?oc=5",
+  "title": "Niagara Purple Eagles - Duquesne Dukes scores en direct, face-à-face et compositions",
+  "executiveSummary": "Niagara Purple Eagles - Duquesne Dukes scores en direct, face-à-face et compositions Sofascore",
+  "summary": "Niagara Purple Eagles - Duquesne Dukes scores en direct, face-à-face et compositions Sofascore",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Vitesse (ex. Niagara)",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-17",
+  "detectedAt": "2026-12-18T05:38:40Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZnJzUjBxd0dxNk5makhUc1k2X2pIQmlWX3RlZ1hwN0cxZnNDNEJ6ZTZpa0pVc2x2OFBWSDJicEdXWEhpdGdLVUpaelhrb3I5TFVvVkFZQjEzRmVvY2F3amF4X19TTEdDaGFXSnhpalVibkRlX0Z3Z3dhSDZjYzhBMXRkckZRN1QtRU1ZcmpBYVc?oc=5",
+  "title": "Pronostic Peterborough Petes Niagara IceDogs - OHL (18/12/2026)",
+  "executiveSummary": "Pronostic Peterborough Petes Niagara IceDogs - OHL (18/12/2026) Ruedesjoueurs.com",
+  "summary": "Pronostic Peterborough Petes Niagara IceDogs - OHL (18/12/2026) Ruedesjoueurs.com",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Vitesse (ex. Niagara)",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-17",
+  "detectedAt": "2026-12-18T05:38:40Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUTRyMktSaEJKM0ZMVnBHV1ZTNEF6YjgtNlJKdXl1cFh4b1ZqcE1FcTNHWnhyMUNUcHlvZVU2ZC1pd1dhT1VpMEpETktCVkxoTVllQmQ0azhVc2w5QURFRW8yLXp2SGQtQlVwOWtOMnlPM3VqR3pOa1FxdDlfVS03aU16djZOa3ZpRndfcC05N2tjNUgyTG9JR2pCbW4td3l6?oc=5",
+  "title": "Résultat Owen Sound Attack Niagara IceDogs 6-5 - OHL (06/12/2026)",
+  "executiveSummary": "Résultat Owen Sound Attack Niagara IceDogs 6-5 - OHL (06/12/2026) Ruedesjoueurs.com",
+  "summary": "Résultat Owen Sound Attack Niagara IceDogs 6-5 - OHL (06/12/2026) Ruedesjoueurs.com",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Relief Software",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-17",
+  "detectedAt": "2026-12-18T05:38:40Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX09QTGZnR0ZSV193bzd1SDNnUzZKMHRfb0lIcXMtMmFxZnhRbXFkNzJTS0pRcmlsdGQ2ZmRteGptWFR0amVlNnNuczl3M3dJVzBseUlmc1pucVFIM2hLNmpRam14MVBZNlFJY1VUUHFickhHQkxtTDY4VzhUU2M0MXNCcWprQXhu?oc=5",
+  "title": "Jéhovah Jiré — Calligraphie en Relief Argenté (2026) by Michèle - For Sale",
+  "executiveSummary": "Jéhovah Jiré — Calligraphie en Relief Argenté (2026) by Michèle - For Sale Artsy",
+  "summary": "Jéhovah Jiré — Calligraphie en Relief Argenté (2026) by Michèle - For Sale Artsy",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Elkedonia",
+  "studio": "ARGOBIO",
+  "publishedAt": "2026-12-17",
+  "detectedAt": "2026-12-18T05:38:40Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Blog",
+  "url": "https://elkedonia.com/elkedonia-jp-morgan-week-san-francisco-2027/",
+  "title": "Elkedonia to attend JP Morgan week in San Francisco",
+  "executiveSummary": "Delphine Charvin, co-founder and Chief Executive Officer, and Mélanie Rouillier, co-founder and Chief Operating Officer, will represent Elkedonia in San Francisco from January 11 to 15, 2027, during J.P. Morgan Healthcare Conference week. F",
+  "summary": "Delphine Charvin, co-founder and Chief Executive Officer, and Mélanie Rouillier, co-founder and Chief Operating Officer, will represent Elkedonia in San Francisco from January 11 to 15, 2027, during J.P. Morgan Healthcare Conference week. Founded in 2025, Elkedonia is developing a first-in-class neuroplastogen for major depression, targeting ELK1, a novel non-synaptic target. The company’s progress to … The post Elkedonia to attend JP Morgan week in San Francisco appeared first on Elkedonia .",
+  "categories": [
+   "Santé"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "idylle",
+  "studio": "QUATTROCENTO",
+  "publishedAt": "2026-12-16",
+  "detectedAt": "2026-12-18T05:38:40Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPbzlIVTJVYTRMNXR0OWZOUUtqUmZkZ2JSNF9CMWRLMGRaMlhuOXczVVZnX1RKdEx0MFZuR0tTUUFBSUU5R3hjVjZwWkloaDZVSjJSNndra2dYODk4Wk5NQjhObWNybkE4ekM5TVpZV2JHVUpjOW5UZFNHQWF4dkl1OU5lN2lieTBydzdtX1g2YXV2Vk1ERXdWMk1Xb1hIZ2NYeTZ0SXhSYzVxTXVteWV5U0J6SWhielpTcEVReTdKN1k2ejZ2dEd3SVJJZGRvVnNrbzZNSlcyZjFUcVBKZG1kVVlESWxYRUdPc3JmSHlGNllaZU43amthT1BYTWwwLXVUR0tn?oc=5",
+  "title": "Arrivée du quinté du mercredi 16 décembre, à Paris-Vincennes : L’Idylle de Jean-Michel Bazire",
+  "executiveSummary": "Arrivée du quinté du mercredi 16 décembre, à Paris-Vincennes : L’Idylle de Jean-Michel Bazire Le Parisien",
+  "summary": "Arrivée du quinté du mercredi 16 décembre, à Paris-Vincennes : L’Idylle de Jean-Michel Bazire Le Parisien",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "idylle",
+  "studio": "QUATTROCENTO",
+  "publishedAt": "2026-12-16",
+  "detectedAt": "2026-12-18T05:38:40Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNOVFYU2ZsRDZTU3I3dWxuYVdKQVpBZVNGZmRGQVp6aUJIVDdralRwNmV5VjRIaWNYRVVWM2NLUGMydjZBWDllWFNhSVFyVGh1Sk9INVl0RGJaZ0VBOUlvNXktRTN4WldNU1FfTFBSX0t3bWFJZGRwU2lwMkkxUmg5VWVQa3JueVFZZTZZa2NJOEtzcmFrcXpJMWFNSTJvNUsxa0lhVDRZWm10MVB5OE1FX0ZrVnpjeFF5SEc2NTJhbW01VWVPb1E0bUtfeDBneU95ZzFLRVBFcjJiM0U?oc=5",
+  "title": "Quinté+ Pmu Prix Poitou-Charentes à Paris-Vincennes le 16/12/2026. IDYLLE EXPRESS, et de cinq !",
+  "executiveSummary": "Quinté+ Pmu Prix Poitou-Charentes à Paris-Vincennes le 16/12/2026. IDYLLE EXPRESS, et de cinq ! Canalturf",
+  "summary": "Quinté+ Pmu Prix Poitou-Charentes à Paris-Vincennes le 16/12/2026. IDYLLE EXPRESS, et de cinq ! Canalturf",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "idylle",
+  "studio": "QUATTROCENTO",
+  "publishedAt": "2026-12-16",
+  "detectedAt": "2026-12-18T05:38:40Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRVJjc1VzbG9SVFU1RlcyOHhyd3NUTG9jNWZGNmxpankwZlA4cExuWDZpNy1uTXRnYXVQbzkxVUdGOFpQYmhnN3Z1UmRQTWxwX2FhTko2YUNtOUVET2JIdERsWTF6WWwzLUdyMXVfcGZ5WnZjcTdsSnZkdWMyeW11SjZ3SmZNeUhncDdhcmNTNURvbWp2V25zelV1aDRKbjhpbWtrYzFKNUdJcHpaM0pJ?oc=5",
+  "title": "Idylle Express, l'outsider séduisant du Quinté+ du mercredi 16 décembre",
+  "executiveSummary": "Idylle Express, l'outsider séduisant du Quinté+ du mercredi 16 décembre Equidia",
+  "summary": "Idylle Express, l'outsider séduisant du Quinté+ du mercredi 16 décembre Equidia",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "La Ruche",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-16",
+  "detectedAt": "2026-12-18T05:38:40Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNHh4VkJpaENZYmFNNnV2MHE3NVNlNTl0RGMzRGJtelJTTU5icWFka0JtV3lnOXFZVnl3NFdzbzNvX2hOZk5fbThqYUpUZjY2UERQTENlZkFocXJCUWlUR1ZZY01mdlQ0OVN4dktqZkxHOWxCTDlJWV96dWdwYTdvOV9ZRFloNmE2UktnNUZtbi1USHJDNGQ5Q1o4ampiRXBzQVdwdFlLVk1xcmc?oc=5",
+  "title": "Photos de \"Fractionné Football Mamadou Sangaré : Dans la ruche\"",
+  "executiveSummary": "Photos de \"Fractionné Football Mamadou Sangaré : Dans la ruche\" TV-Programme.com",
+  "summary": "Photos de \"Fractionné Football Mamadou Sangaré : Dans la ruche\" TV-Programme.com",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Vitesse (ex. Niagara)",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-16",
+  "detectedAt": "2026-12-18T05:38:40Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZy1qWWdmRm9WdmtEeWdxb3dGNFVRV3RBeUMtbFRXajM0RGxSWXVua0lhcGJ4dnpZQVFudWlxX1R4SV8tSC1qZzUwUGNkOVpWZno2Y3RnT3YyREpDUFdPVHFXZFZERTc3aGpwVVIxem1mdERwZWQxNzAwMURWX1dmeWxucTM5RTJoMXA2LUVZVENrXzFueTdpRjM1SS1WQ3kx?oc=5",
+  "title": "Résultat Niagara IceDogs Owen Sound Attack 7-2 - OHL (21/11/2026)",
+  "executiveSummary": "Résultat Niagara IceDogs Owen Sound Attack 7-2 - OHL (21/11/2026) Ruedesjoueurs.com",
+  "summary": "Résultat Niagara IceDogs Owen Sound Attack 7-2 - OHL (21/11/2026) Ruedesjoueurs.com",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Vitesse (ex. Niagara)",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-16",
+  "detectedAt": "2026-12-18T05:38:40Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZ0hmelVaWFo0MWtRUkRmTGd6ajJ1NjdnUmNXOVRXVWR2b2xnOFJEaXplbUVGMGthR2FfdVdKZm4xS0RraXBsMnd5NnlEM0JydEJ1RTBVRTdJWTdDMElIcmtxcHlQTXpPRTlBLVRkWjNUYkc2RW1sa3hheW5HQjFuWE1icjlZM0M5QTlEXzlQdmpRSlh4MklKdFBGRE5MYmtOOGEyRlY4SE9pdVZOVEJESlZiV0VnWjgweUhiUk1LbkJQRkowY0JwWQ?oc=5",
+  "title": "Holiday Operating Hours for Fort Erie and Port Colborne Urgent Care Centres",
+  "executiveSummary": "Holiday Operating Hours for Fort Erie and Port Colborne Urgent Care Centres Niagara Health",
+  "summary": "Holiday Operating Hours for Fort Erie and Port Colborne Urgent Care Centres Niagara Health",
+  "categories": [
+   "Santé"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
   "company": "idylle",
   "studio": "QUATTROCENTO",
   "publishedAt": "2026-12-16",
@@ -264,6 +570,60 @@
   "title": "L'IA obtient plus de 32.000 correspondances de visages de victimes de l'Holocauste",
   "executiveSummary": "L'IA obtient plus de 32.000 correspondances de visages de victimes de l'Holocauste Foro3D",
   "summary": "L'IA obtient plus de 32.000 correspondances de visages de victimes de l'Holocauste Foro3D",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "idylle",
+  "studio": "QUATTROCENTO",
+  "publishedAt": "2026-12-15",
+  "detectedAt": "2026-12-18T05:38:40Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNDFiN0hqc0d4UFdFdGtqSW9HYWdTVnVoRDQzYmRCYktmeVRVcHVIQ09tVG9lN0NnOHBiRjhjY1p1Zi1XQ1A3MEM3QTc0QWdnR25oN0h4WGpXSXZ6Ujd2eklWWUwteFZTT1BTdTJhWTN4UnFkbWZNQkE4TDNpaTdYUUVMT2ZhQ200YVozanJHN3FFSDVRWFljSTBXZFBkQUEtOUkxYW5HdlpJd0xIUW5PVDBxNnk4ODZaN2U5dy1vSEcxTmRaM29v?oc=5",
+  "title": "Prix Poitou-Charentes : IDYLLE EXPRESS débloque son compteur du meeting",
+  "executiveSummary": "Prix Poitou-Charentes : IDYLLE EXPRESS débloque son compteur du meeting Turfomania",
+  "summary": "Prix Poitou-Charentes : IDYLLE EXPRESS débloque son compteur du meeting Turfomania",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Fabriq",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-15",
+  "detectedAt": "2026-12-18T05:38:40Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Blog",
+  "url": "https://fabriq.tech/2026/12/15/reunions-en-cascade-industrie/",
+  "title": "Réunions en cascade en industrie : le guide du Tier 1 au Tier 5",
+  "executiveSummary": "L'essentiel en 5 points clés Une cascade relie quatre à cinq niveaux : du Tier 1 (équipe de production) au Tier 5 (réseau d'usines), chacun traite ce qu'il peut résoudre et remonte le reste. Chaque niveau a son rythme : 10 à 15 minutes au T",
+  "summary": "L'essentiel en 5 points clés Une cascade relie quatre à cinq niveaux : du Tier 1 (équipe de production) au Tier 5 (réseau d'usines), chacun traite ce qu'il peut résoudre et remonte le reste. Chaque niveau a son rythme : 10 à 15 minutes au Tier 1, 30 minutes en hebdomadaire au Tier 4. L'escalade suit des critères écrits : sécurité, seuil dépassé, ressource manquante, récurrence. La réponse doit redescendre : sans retour vers l'équipe d'origine, plus personne n'escalade. Standardiser puis digitaliser : des définitions communes rendent les sites comparables, et la digitalisation accélère la remon",
+  "categories": [
+   "Industrie"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Relief Software",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-15",
+  "detectedAt": "2026-12-18T05:38:40Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVFZFckNnOThLa2xpWGxoV1FQc2JMbjJvOXY1aWFnNE9iX0hvMUpnTFNXdDlWNDNsUHBlRXhxMVVnSjJEWEtfOVYwUjgwZ29CM29HUzd3ZHA4UFNuNVoxNTFjLWpYVVJPZjIzekZfLVFmQ0ZveWl4ZzFmeV9CR0hLWDlXLWFGWE8xd1oyelhaRjhuZWZIWXg1Q0RlYlJyMGptLUpKVlMwMkNJUTRXMU5VLVNaWQ?oc=5",
+  "title": "WisdomTree Wins SEC Relief for Tokenized ETF Shares",
+  "executiveSummary": "WisdomTree Wins SEC Relief for Tokenized ETF Shares TradingView",
+  "summary": "WisdomTree Wins SEC Relief for Tokenized ETF Shares TradingView",
   "categories": [
    "Corporate"
   ],
@@ -660,6 +1020,42 @@
   "title": "Mido Commander 1959 : un cadran saumon tout en relief",
   "executiveSummary": "Mido Commander 1959 : un cadran saumon tout en relief We Love Watches",
   "summary": "Mido Commander 1959 : un cadran saumon tout en relief We Love Watches",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Fabriq",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-14",
+  "detectedAt": "2026-12-18T05:38:40Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Blog",
+  "url": "https://fabriq.tech/2026/12/14/integrer-lia-au-programme-opex-nest-plus-une-option/",
+  "title": "Intégrer l’IA au programme OpEx n’est plus une option",
+  "executiveSummary": "La demande fluctue d'un trimestre à l'autre. Les marges se compriment. Les experts qui connaissent chaque ligne partent à la retraite, souvent sans avoir transmis ce qu'ils savent. Et la direction générale attend du COO une réponse sur l'IA",
+  "summary": "La demande fluctue d'un trimestre à l'autre. Les marges se compriment. Les experts qui connaissent chaque ligne partent à la retraite, souvent sans avoir transmis ce qu'ils savent. Et la direction générale attend du COO une réponse sur l'IA, parfois avant même qu'il ait pu formuler la question. Les leviers classiques de l’excellence opérationnelle restent justes. Les standards, les rituels, le Gemba et les Kaizen ont fait leurs preuves. Mais ils avancent à la vitesse des équipes qui les portent, et ces équipes n'ont pas grandi au rythme des sollicitations. Seuls, ces leviers ne suffisent plus.",
+  "categories": [
+   "Industrie"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Relief Software",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-14",
+  "detectedAt": "2026-12-18T05:38:40Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQjdzaGhzVk9nQjF1YU04R3E0ZC11ZlhQdkxlblFKeEpDejJodmVEcWo3TUtZMmVyT29qNHU0YlVZVkc1bjZoQVRiejU5dGhGaWVJeFFNVmNILVphWU9adVVWNGFtSV9EMEVuN2pOLWtGdGw5d054aTVUcUJLUl9DNlFCUWdUR3p4Q2JGaEsyd1h2Uk9ZUXozVzJ1S0F0ZXMtaV8zSVZ2ZkNldDRpa2pVLUQ3VGlUaGc0?oc=5",
+  "title": "Charmes-sur-Rhône. L’association Rapid Relief Team offre des repas au personnel de l’Ehpad",
+  "executiveSummary": "Charmes-sur-Rhône. L’association Rapid Relief Team offre des repas au personnel de l’Ehpad Le Dauphiné Libéré",
+  "summary": "Charmes-sur-Rhône. L’association Rapid Relief Team offre des repas au personnel de l’Ehpad Le Dauphiné Libéré",
   "categories": [
    "Corporate"
   ],
@@ -1437,6 +1833,42 @@
   "title": "Pronostic live Brampton Steelheads Niagara IceDogs - OHL (12/12/2026)",
   "executiveSummary": "Pronostic live Brampton Steelheads Niagara IceDogs - OHL (12/12/2026) Ruedesjoueurs.com",
   "summary": "Pronostic live Brampton Steelheads Niagara IceDogs - OHL (12/12/2026) Ruedesjoueurs.com",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Relief Software",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-11",
+  "detectedAt": "2026-12-18T05:38:40Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMV9Ld282MUJ6eGZmTERDaVVnSEJwaGpuNzhHQ2NIWEQxZHpjME9oWHhMOFRVSkdLN1Y2MWdsTEVzdVZKTS1udEd5YjRET3ZsWnJvMVYxN2tsVUlzYU9DMUNVWWxuQ2QwdXVBeUdEdXZ2d202dkRLdzNDQmJJRkdWUk1KZFUyRmdNSFExQ1ZRRFhzeG1PWGpMQ2xrVW96QnNSVmdJd3BCRG9HaXo2SUE?oc=5",
+  "title": "Cluses. Le Projet Relief ouvre les portes de son marché de Noël",
+  "executiveSummary": "Cluses. Le Projet Relief ouvre les portes de son marché de Noël Le Dauphiné Libéré",
+  "summary": "Cluses. Le Projet Relief ouvre les portes de son marché de Noël Le Dauphiné Libéré",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Relief Software",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-11",
+  "detectedAt": "2026-12-18T05:38:40Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMktJR1lZLWp4R2wxclhxaGx3WW9EdzhvMzBEQ3R2U0F0RnBLWW9fS2hTdHoyMGZGVzlkX2t5WnNhSnNlNDc0c2ZHMVNpRkM5cmJVaWVCUmN0M3V0Nl9rVVpQbUhjR1dnN1NmTWZFZzVXcWF2VDRETFZ0Z2VGVmQ2QjRUTzQ0NkF1QzNhSmc1RXc2eXY1THZpcEYzNWY1S2tsNWN6QldVZWdLZWM?oc=5",
+  "title": "La vie en relief arrive en 3D au festival Premiers Plans d'Angers",
+  "executiveSummary": "La vie en relief arrive en 3D au festival Premiers Plans d'Angers Foro3D",
+  "summary": "La vie en relief arrive en 3D au festival Premiers Plans d'Angers Foro3D",
   "categories": [
    "Corporate"
   ],
@@ -2979,6 +3411,24 @@
    "transformation digitale",
    "innovation"
   ]
+ },
+ {
+  "company": "La Ruche",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-05",
+  "detectedAt": "2026-12-18T05:38:40Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRzF0dGZNX21xRnlfaXR1dl9QSlVjQjBGQThnQU0wLTJSdktsQUNzazhxTFhSYzkxZGxjeXJPSHBMNHhUUk1EeDhTLWhTc3hseDJFejlmdGR5Vnlld3lkVzJabmVjRlNzZ1Y5bTcwODIwb3dFTFVQTTJYbzBHWnJNMTdCeTB6ejhsaU9majF6VjNhbHNoYTd3bWtYSGxNdjY3Z2M4cFRtbllmOHhjbEpXU1E2ekw5RjhGZWZmMWZQZXFMZk9FeTFtLUlHZUhFajdMZEJINHZR?oc=5",
+  "title": "Marché de Noël à La Ruche : plus de 40 exposants et animations festives à Beaumont",
+  "executiveSummary": "Marché de Noël à La Ruche : plus de 40 exposants et animations festives à Beaumont La Montagne",
+  "summary": "Marché de Noël à La Ruche : plus de 40 exposants et animations festives à Beaumont La Montagne",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
  },
  {
   "company": "Kompa",
