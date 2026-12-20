@@ -1,5 +1,41 @@
 [
  {
+  "company": "Motiv",
+  "studio": "IMAGINATION MACHINE 2",
+  "publishedAt": "2026-12-20",
+  "detectedAt": "2026-12-20T05:31:09Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQYnFReGxmcTA3b3N3Nm51VjdDRGR0dHc3TW1xRFhvNEo3bWs5WFF5WW9obWRjUjIxVGdmdG9CWV92YU1TNF9vV0tjZzlLNExnSVpweW51bHRUcmItTnM5TGZ0TzBoMFhoTlJ2UU0zVFdIbXN0d3E0VEVyV0dOVkI3NzFmeERPeXlrWXNoaTBlcjFCVG5vNlNHUTVxaVUzX0hDb1BndHZYai1CUjY3ZVlaMHlkQldmbG04OEN1TE1tMTNIRVZzUHlNZzhRZUZ6dEVTWUlQNWxrZEx0bmpsZU1zcTZQa1JMbkFqdGd5MHlVdXJRY05Xd0FfTndTOFUtV1Fh?oc=5",
+  "title": "Concerts \"Happy funny\" à la Maison des jeunes et de la culture de L’Isle-Jourdain : le Cirque penché et Loco Motiv’ lancent 2027",
+  "executiveSummary": "Concerts \"Happy funny\" à la Maison des jeunes et de la culture de L’Isle-Jourdain : le Cirque penché et Loco Motiv’ lancent 2027 ladepeche.fr",
+  "summary": "Concerts \"Happy funny\" à la Maison des jeunes et de la culture de L’Isle-Jourdain : le Cirque penché et Loco Motiv’ lancent 2027 ladepeche.fr",
+  "categories": [
+   "Lancement produit"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "La Ruche",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-19",
+  "detectedAt": "2026-12-20T05:31:09Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbzE5aGQyTWJEaHRWQ2E4b0VXZXRlT3RLd0Y3QjNyN2FwM1lhcjV4cGRYZ21GY3ZDbVlhanhGX0lWM29FMVVHV1ZVOVltN1JIZjZ4SlJNY1VoUWxqRUs2aXNTUkZrOERrLTBhb245aDg5MzV5dkxweUY2blBKSnExYk5yT3RKOEtYUkg3VTA4eEQxYUxHSHpOdjZnX0l3TEQ3aUtINnl1cEVnb1U?oc=5",
+  "title": "Un chevalier convoite Belle à la Ruche Théâtre, à Marcinelle",
+  "executiveSummary": "Un chevalier convoite Belle à la Ruche Théâtre, à Marcinelle Sudinfo",
+  "summary": "Un chevalier convoite Belle à la Ruche Théâtre, à Marcinelle Sudinfo",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
   "company": "idylle",
   "studio": "QUATTROCENTO",
   "publishedAt": "2026-12-19",
@@ -47,6 +83,24 @@
   "title": "Pronostic Niagara IceDogs Kingston Frontenacs - OHL (20/12/2026)",
   "executiveSummary": "Pronostic Niagara IceDogs Kingston Frontenacs - OHL (20/12/2026) Ruedesjoueurs.com",
   "summary": "Pronostic Niagara IceDogs Kingston Frontenacs - OHL (20/12/2026) Ruedesjoueurs.com",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "La Ruche",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-18",
+  "detectedAt": "2026-12-20T05:31:09Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSDR4YlFSQUliOFBFTlF0S19rRGx1Mi1SMjBpdFpnYVphWFVNYzV4bXNPWGc1NmtXTzhQb0JjWW83QTNtTVpFQnhJcVhXeEJ1OWJMZDNnM3hVbGFpTnBjUzFXQ3dYcUNudkZJaWVZSFR3T0xqNGpiSkFvZXdNeGZBbWd4cTd3QQ?oc=5",
+  "title": "La Ruche en Scène - Orléans",
+  "executiveSummary": "La Ruche en Scène - Orléans jds.fr",
+  "summary": "La Ruche en Scène - Orléans jds.fr",
   "categories": [
    "Corporate"
   ],
@@ -247,6 +301,24 @@
   "summary": "Les élèves plongent au cœur de la ruche grâce à la réalité virtuelle ladepeche.fr",
   "categories": [
    "Levée de fonds"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Relief Software",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-17",
+  "detectedAt": "2026-12-20T05:31:09Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQc1RaZGpRY0ZPUWEwYUpBQXQ5UEhQemRBRmtsTW53bVpDUVpxRmFHZmduWENSdWpTSnVxSlBpRzFSTDVrNEtjb253UC13UHFMRG5vMWpFWXF2ajdmVHg3T0xocHRjTWtNUDJQMzlKYVRTNGNqS0psbW8tTnNkeFI0amxVWE91R19rTXJMeDNkVFpRdw?oc=5",
+  "title": "Test – Imprimante UV xTool O1 Omni : une impression qui a du relief",
+  "executiveSummary": "Test – Imprimante UV xTool O1 Omni : une impression qui a du relief Le Café du Geek",
+  "summary": "Test – Imprimante UV xTool O1 Omni : une impression qui a du relief Le Café du Geek",
+  "categories": [
+   "Corporate"
   ],
   "keyPoints": [],
   "keywords": []
@@ -463,6 +535,60 @@
   "summary": "Delphine Charvin, co-founder and Chief Executive Officer, and Mélanie Rouillier, co-founder and Chief Operating Officer, will represent Elkedonia in San Francisco from January 11 to 15, 2027, during J.P. Morgan Healthcare Conference week. Founded in 2025, Elkedonia is developing a first-in-class neuroplastogen for major depression, targeting ELK1, a novel non-synaptic target. The company’s progress to … The post Elkedonia to attend JP Morgan week in San Francisco appeared first on Elkedonia .",
   "categories": [
    "Santé"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Vitesse (ex. Niagara)",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-16",
+  "detectedAt": "2026-12-20T05:31:09Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQV3dqVDZjX3l0aUQzd3lHdk5vSkdOMWE4d3hmTmVtWS1sV3NvT1BqbUFOVGZTbUlSeWFwTWRydS15QjRNXzd2VFpOczYyOEFiY0VZYUlZZjhqb2wyS1dfYVBGT2NfNHBjaXhlQ1dTdzdKVmFSTWVzQkdoZU9xdUZPSkZaSkZwdFh5RTg2bFVsQVgtUjhYd1dhZjQ3LW4tUy1fOHp6MEtBb3A1aWludXZJbVVqMlZPQlBqX2R2VjRRLXcwWE00cjc2b0ptUUZrUHJpQ0NDdWdnUjVnNlpjR1I2N09DVEwzWW9SZHBySThuOE5PREo4ek5yQzBR?oc=5",
+  "title": "Heures d’ouverture des Centres de soins d’urgence mineure de Fort Érié et de Port Colborne pendant la période des Fêtes",
+  "executiveSummary": "Heures d’ouverture des Centres de soins d’urgence mineure de Fort Érié et de Port Colborne pendant la période des Fêtes Niagara Health",
+  "summary": "Heures d’ouverture des Centres de soins d’urgence mineure de Fort Érié et de Port Colborne pendant la période des Fêtes Niagara Health",
+  "categories": [
+   "Santé"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Vitesse (ex. Niagara)",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-16",
+  "detectedAt": "2026-12-20T05:31:09Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVmxXNllZb28wZjczanFTWTRuX240LXc1TllwTlprc25OSWtYMS10TlRpaG9wUlFfTW9mVmtFWHpvLUdHX0Jacm5LSFk2bW9ENEx2cXpqQktDNXZoOXhvQm1MSC1mY2JFV2xGRHFKdmpWUlpyX01kcVh1WU1uRzhaRTNiVmdVbm83Rkd5aXBNUzFNamJrUjRnVjY2Q0REUUVsQUE?oc=5",
+  "title": "Résultat Niagara IceDogs Peterborough Petes 3-4 - OHL (01/11/2026)",
+  "executiveSummary": "Résultat Niagara IceDogs Peterborough Petes 3-4 - OHL (01/11/2026) Ruedesjoueurs.com",
+  "summary": "Résultat Niagara IceDogs Peterborough Petes 3-4 - OHL (01/11/2026) Ruedesjoueurs.com",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Vitesse (ex. Niagara)",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-16",
+  "detectedAt": "2026-12-20T05:31:09Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMS02ZTBjcWxfS2I0QTNjZkdZS1J2amwwQVJ2X1hWSUZ0dl9Ed3dRak5MU0pKU25hNG1YaHMtaUFabGNwS1NNVWhXVk1wY2o3UFBjbGpOZHpEVE5UUE40YWstMTNFUDhpNGIxX3NncmhzR1NCWGdIM21ITzJvWnQ0aXNPR3RYRXRlNDBQNjdiRU10Z2RCMkdVV0VnQ3BPb01tUV9Xa3FwZ1Z6dDc2VHFrcXJYMnQ1OHVSRVNYN0RaeldUQVB0?oc=5",
+  "title": "La police de Niagara recherche les suspects du meurtre de deux personnes en Ontario",
+  "executiveSummary": "La police de Niagara recherche les suspects du meurtre de deux personnes en Ontario arabcanadanews.ca",
+  "summary": "La police de Niagara recherche les suspects du meurtre de deux personnes en Ontario arabcanadanews.ca",
+  "categories": [
+   "Corporate"
   ],
   "keyPoints": [],
   "keywords": []
@@ -876,6 +1002,24 @@
   "title": "L'IA obtient plus de 32.000 correspondances de visages de victimes de l'Holocauste",
   "executiveSummary": "L'IA obtient plus de 32.000 correspondances de visages de victimes de l'Holocauste Foro3D",
   "summary": "L'IA obtient plus de 32.000 correspondances de visages de victimes de l'Holocauste Foro3D",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Vitesse (ex. Niagara)",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-15",
+  "detectedAt": "2026-12-20T05:31:09Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1wOHJQQTgtbzIzTFdzb1VHZk1sUU4ybnJTbmFrOGUydy1VTlF3V0p6TzIycFRiS2RreFgwU3lNUW9kT3AtMFQxbXoybS1ZbmNCYnFQNEZOVDNxcHpxa1ZJWGJ3?oc=5",
+  "title": "Les chutes du Niagara… sans eau ! (Ontario, Canada)",
+  "executiveSummary": "Les chutes du Niagara… sans eau ! (Ontario, Canada) pvtistes.net",
+  "summary": "Les chutes du Niagara… sans eau ! (Ontario, Canada) pvtistes.net",
   "categories": [
    "Corporate"
   ],
@@ -1589,6 +1733,24 @@
   "company": "Juno",
   "studio": "OSS VENTURES",
   "publishedAt": "2026-12-13",
+  "detectedAt": "2026-12-20T05:31:09Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBselJUTUEyTGJXQmdWRlBld21PVU16dTJBTkZobUJJbUxtZFNiTmUyTGFpUGVxbU1oY1BXLVVpb2lwSFJFdGRFbml6V29QZDROSnpGUFVKSGxVcnZlOVF6QzQwQVV0eTI4ZElWYksyNA?oc=5",
+  "title": "Juno Jean Baptiste – page 21",
+  "executiveSummary": "Juno Jean Baptiste – page 21 lenouvelliste.com",
+  "summary": "Juno Jean Baptiste – page 21 lenouvelliste.com",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Juno",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-13",
   "detectedAt": "2026-12-19T05:31:39Z",
   "highPriority": false,
   "importance": 30,
@@ -1867,6 +2029,24 @@
   "title": "Juno Jean Baptiste – page 11",
   "executiveSummary": "Juno Jean Baptiste – page 11 lenouvelliste.com",
   "summary": "Juno Jean Baptiste – page 11 lenouvelliste.com",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Vitesse (ex. Niagara)",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-12",
+  "detectedAt": "2026-12-20T05:31:09Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRG02c082V3B2Wi15UFRMM2gydWNXRmtLT3RDVWJxU2YtX2lBR1JYaUhGZk54MmRVcXNZcmVXMzJkd2hmRUZsYmpnTTJ0VjBhSHJFSGJ6b2F0MllYaTNUZ0JTc08xOHExMWlFdlZPdGhTTERzcmxpcDBWb2dpeEhDakVLY2k0cG82NjctdU9XQlF5OXJWdElFdEV3TkdBRjZ2c1RJ?oc=5",
+  "title": "Résultat Brampton Steelheads Niagara IceDogs 3-4 - OHL (12/12/2026)",
+  "executiveSummary": "Résultat Brampton Steelheads Niagara IceDogs 3-4 - OHL (12/12/2026) Ruedesjoueurs.com",
+  "summary": "Résultat Brampton Steelheads Niagara IceDogs 3-4 - OHL (12/12/2026) Ruedesjoueurs.com",
   "categories": [
    "Corporate"
   ],
@@ -2930,6 +3110,60 @@
   ]
  },
  {
+  "company": "Relief Software",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-09",
+  "detectedAt": "2026-12-20T05:31:09Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbUh5dzhjOGJwWVhKdUNURmt3bFM5VlZJd2NMSmhTelVNeTdzeTVxbUEzSUNLLUdDdHNFMkdsMFBDdDFjOTY2bDdPdldTeEZaUzdZRUFEZVZ2WHlsTEtJQzAzOVBaOHhjLTczajhhbXBZd3BaMS1wMllnMzFwWFhvakp4dmtOaTVuQXFDOFJva2dlT1dtWGd3bEJfdHJOeURtOHRfLWFaRHZhT1pFRFJ2dng5NURnS1FlbkZiZ2ViM3lGeU1kZVlGUzZn?oc=5",
+  "title": "L'agence humanitaire internationale Catholic Relief Service (CRS) recrute pour ces 02 postes - 09 décembre 2026",
+  "executiveSummary": "L'agence humanitaire internationale Catholic Relief Service (CRS) recrute pour ces 02 postes - 09 décembre 2026 YOP L-FRII",
+  "summary": "L'agence humanitaire internationale Catholic Relief Service (CRS) recrute pour ces 02 postes - 09 décembre 2026 YOP L-FRII",
+  "categories": [
+   "Expansion internationale"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Relief Software",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-09",
+  "detectedAt": "2026-12-20T05:31:09Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPb19VeDhIQWNybXhvRXZRNTBNbjNiR0hSMFJnSTBrWHNZQjJJYXNJc1pWbi1Xc2JYMVFNNkl2b2pGSElmN1hiOEVhc20wQ0xwX2NtX18ydHNpbkVLTzZiOGx1WVBsNExES1RtR3hxaGdBU0VPaTFYR2VQTmthVnkyU1lIaEJpZWp0cVVxN0dzS29mTGFhMzYxelFSZE01WGZZTnNTTXdxMDU3Qkd1WTNYTGptaWlHYTlUcXowZ1U1VmQ4UndzRnpCZ2FNNFdWdnBJOWVkRUZkalV3eGpFcHZsQzBlaWtPUWZRbDhIUTFoN1Q2VVZud0dPbUdmNWxUZTdJN1ZLcXROREEzZHpkZ0ZB?oc=5",
+  "title": "« Un Brest disparu à jamais » : le plan-relief de la ville, réalisé au début du XIXe siècle, va enfin être présenté aux Brestois",
+  "executiveSummary": "« Un Brest disparu à jamais » : le plan-relief de la ville, réalisé au début du XIXe siècle, va enfin être présenté aux Brestois Le Télégramme",
+  "summary": "« Un Brest disparu à jamais » : le plan-relief de la ville, réalisé au début du XIXe siècle, va enfin être présenté aux Brestois Le Télégramme",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Relief Software",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-09",
+  "detectedAt": "2026-12-20T05:31:09Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNRVExZEdEZmpTV3lfeFF6TGhvSVMyVFZUdFhGVUU0aThsRjdIY3I4clluZm90THZqeTFmTF9Kcy1PbGpBNzA1aG1PU2JRaFBYekpBRzZRc3J1elh1S0o5SGl2VTRIc0ZXWVMzQW1tRDVod1JjeGEzbmR2UUNjN2FUVlEyek82bUdLdTFNb1lHR2hQcWgwZVh3YXFSdUNMNzdTNDVDZFYzOWotcXhIUE1ZY2NRVDUyYUZNT2xSTHdqVHdBQ0xwZm5WQU9wWXJuTUhacGJzNkxIZHZQMzBEam80NHQtdWdFRHZmNnRKSWhpU2o2REt5Uy1MdDJ2YXJHdjBBbk5QMzB4SWkzMmNsUEh4bjFrcDNvV0FVbThESXRPUUR1aklSdDFhdkt1WG9pbHYxRnc?oc=5",
+  "title": "« Il montre un Brest disparu à jamais » : construit au XIXe siècle, l’immense plan-relief de la Ville retrouvera Brest « à l’horizon 2031 »",
+  "executiveSummary": "« Il montre un Brest disparu à jamais » : construit au XIXe siècle, l’immense plan-relief de la Ville retrouvera Brest « à l’horizon 2031 » Ouest-France",
+  "summary": "« Il montre un Brest disparu à jamais » : construit au XIXe siècle, l’immense plan-relief de la Ville retrouvera Brest « à l’horizon 2031 » Ouest-France",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
   "company": "La Ruche",
   "studio": "OSS VENTURES",
   "publishedAt": "2026-12-09",
@@ -3139,6 +3373,78 @@
   "title": "Biom InnoV : protéger les cultures autrement, sans renoncer à la performance",
   "executiveSummary": "Biom InnoV : protéger les cultures autrement, sans renoncer à la performance Le Figaro",
   "summary": "Biom InnoV : protéger les cultures autrement, sans renoncer à la performance Le Figaro",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Holo",
+  "studio": "IMAGINATION MACHINE 2",
+  "publishedAt": "2026-12-08",
+  "detectedAt": "2026-12-20T05:31:09Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jN1ZlUGt4Q21WSkNnQUFpMGdqVHBzMFo1bDFWMUNMX3Ric2xwN1ZpTGtMVnh5d2JZUGFiOWd5c2FvQ2tnSFQ0SXZBbHVKMTktYXVEdGRwMnlKd19OWWw4VUVYam81TFVzcG92YW80bWJDakh4TDM3UktqTGhVSXM?oc=5",
+  "title": "Immobilier : Holo se lance au Maroc",
+  "executiveSummary": "Immobilier : Holo se lance au Maroc L'Economiste",
+  "summary": "Immobilier : Holo se lance au Maroc L'Economiste",
+  "categories": [
+   "Lancement produit"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Bluefins",
+  "studio": "4ELEMENTS FUND 1",
+  "publishedAt": "2026-12-08",
+  "detectedAt": "2026-12-20T05:31:09Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNdElZWXJBa0RIU2hYS0VZVXcydTFJZXJyRVZyeWNNYzV1b21MalpBYnJMSXB1T0ZvaTN2dTBxaWNPX01qX3J4NndhNlFHV09RcFYwanRLYlJXRFdobHpQdjV6U3hzVXNkTDJxMDY4T215WmJaOHJHQ056QWtaOVJDSEpFRU5qZzJ2NjIxb1ZQVkRJQ19vSHhuNzV3S3hUUTdKQ1doTzg5NTBkb2xzbHUzNW43ZnpXZWhMVk1HNGhWWnZtOEZ4ZTl3azhpOVVNRUFzNE03anpZY2J1VkU4UVV4Nm5jaURUdVdmdFQxb2wzWmk5Y08tOTRNTHJ4LUFZVm9feGlycEM0SFd5OV9ITHFrSTR1cWN5NW14R0ZDNlM2ald2QWNWZHQxVURheDlpazJQVWxHODU4UGtrc0l3MnNOUEV5MS1yU2hKTWRCSGtCMDRGNVMzMmxr?oc=5",
+  "title": "Le brestois Bluefins s’associe à l’armateur Lomar pour le déploiement de son hydrofoil qui réduit la consommation en carburant des navires",
+  "executiveSummary": "Le brestois Bluefins s’associe à l’armateur Lomar pour le déploiement de son hydrofoil qui réduit la consommation en carburant des navires Ouest-France",
+  "summary": "Le brestois Bluefins s’associe à l’armateur Lomar pour le déploiement de son hydrofoil qui réduit la consommation en carburant des navires Ouest-France",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Juno",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-08",
+  "detectedAt": "2026-12-20T05:31:09Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRmVpYzdwSVRnajNlOURpcG1yblUxZXFUNmJKREx1S3A5TldiUXdrNDhvZGRzTWdJWjl5SmtSeG9vX0FBaUVFTnQ4eDJMblZhOEFVa1NzOXdEbWItOUNSZDd2YTJuU2hkajkyQVZDTXVIWmVYOWxtNnd2NkFKWXRVaS1VaUVIanhub1hEU0tn?oc=5",
+  "title": "Le recrutement des bénévoles est lancé pour les Prix JUNO 2027",
+  "executiveSummary": "Le recrutement des bénévoles est lancé pour les Prix JUNO 2027 The JUNO Awards",
+  "summary": "Le recrutement des bénévoles est lancé pour les Prix JUNO 2027 The JUNO Awards",
+  "categories": [
+   "Lancement produit"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Relief Software",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-08",
+  "detectedAt": "2026-12-20T05:31:09Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOTBjejhaWUhoV2d6Rm5TRV9tQzIwa3NJZFZrNWRJY1VpN0J5US0wTDV1b0xPUGVFTjE2NXY0VUNIUHZ2YjlueUpqQU0tcERuV0dhaHcyeWR2bXh6UkZ6Q0Q1dXZsNVlZeGxqV1otUlJQdVpqcXM4aThBTlo3QTRNclphMzloaEk4Ujk0UGpoRjJDMTltTTFkd2JweTdoT0xYS3ZGOEV0UDZmbVVrQ1JCckwtNk1sOVZITllzbHluX09mVUttWTBj?oc=5",
+  "title": "Ciné-débat autour des Fleurs du manguier au cinéma Le Relief de Sélestat",
+  "executiveSummary": "Ciné-débat autour des Fleurs du manguier au cinéma Le Relief de Sélestat jds.fr",
+  "summary": "Ciné-débat autour des Fleurs du manguier au cinéma Le Relief de Sélestat jds.fr",
   "categories": [
    "Corporate"
   ],
