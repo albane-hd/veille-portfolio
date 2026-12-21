@@ -1,5 +1,77 @@
 [
  {
+  "company": "idylle",
+  "studio": "QUATTROCENTO",
+  "publishedAt": "2026-12-20",
+  "detectedAt": "2026-12-21T05:55:24Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNeVYzTjJWYkVZZ3pPQ2FfYkN6X2xSV00tOUJiR01tWnU2YTZicGxvb1hIMDV0LVVmVGVqVDFjdTZIV1A1NHJtOFlyLU9OcFBPNUJURHRFUnlRbVJURG92OGV5VXVQQ1gtOHVnb0FvOU1yaXdDVmlFR3BmN0RLV21aXzlkTXBuMTlpcjM2WVJvYmN5cnpFX0gzQ3hjZXBlRXV3aF96eTFWZXBrbDZobTB4cHIwb21ZSlhCcjBLRmtHNUNEUnlJaEphZmlaNWNFSVRSN1o2dnIzZlhfQjdwQ0o5YUxwN2hOX0k4Yl9qLXRFRnlQUzk0VEFzaFpoRmJUMWpFSVE?oc=5",
+  "title": "Yvan Le Bolloc’h a 65 ans : depuis 38 ans, il vit une idylle loin des projecteurs avec Noushka, la mère de ses deux enfants...",
+  "executiveSummary": "Yvan Le Bolloc’h a 65 ans : depuis 38 ans, il vit une idylle loin des projecteurs avec Noushka, la mère de ses deux enfants... Gala",
+  "summary": "Yvan Le Bolloc’h a 65 ans : depuis 38 ans, il vit une idylle loin des projecteurs avec Noushka, la mère de ses deux enfants... Gala",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Juno",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-20",
+  "detectedAt": "2026-12-21T05:55:24Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcHlpX0pVRXBBMHpWN1dkNjk1QktNUEFmMXZxTUJ3aENKY1F1bXFNSURkcWxjM0NYUVpwU1NoNFJpTmdJbnVWMHdGTXZVd3NhWXpuUWJEN19EMWFCc0EydU4wcHh2R1RQanFkVjh4QlB2YXFUaWlVWl9iOG9WV2FtRVRlZ0gteVdENFFyWXA4aTQ4cjZ2cFdOd0dvUldhbDE5WUx3?oc=5",
+  "title": "France Inter. . À l'occasion de la sortie de son EP, (D)Juno raconte sa passion pour les langues. Français, anglais, espagnol, créole… Elle s'est même lancée dans l'apprentissage du norvégien sur un coup de tête. Une initiative qui lui a réservé une jolie surprise lors d'une séance de dédicaces. ➡️ https://l.franceinter.fr/rCZ",
+  "executiveSummary": "France Inter. . À l'occasion de la sortie de son EP, (D)Juno raconte sa passion pour les langues. Français, anglais, espagnol, créole… Elle s'est même lancée dans l'apprentissage du norvégien sur un coup de tête. Une initiative qui lui a ré",
+  "summary": "France Inter. . À l'occasion de la sortie de son EP, (D)Juno raconte sa passion pour les langues. Français, anglais, espagnol, créole… Elle s'est même lancée dans l'apprentissage du norvégien sur un coup de tête. Une initiative qui lui a réservé une jolie surprise lors d'une séance de dédicaces. ➡️ https://l.franceinter.fr/rCZ Facebook",
+  "categories": [
+   "Lancement produit"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Juno",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-20",
+  "detectedAt": "2026-12-21T05:55:24Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBSaXZYODFJRl8xM2wwVy04ZklJSUpFeDB5d3ZzaXBMSS1Pbm9sRnE5b0pscnIzd3hnLVNJaV9RU1RacENOU0F6RjhTdEo2LTN0TVE?oc=5",
+  "title": "JUNO AKOZE AMATEKA I HUYE🔥ABANTU BOSE BAGIYE MU BICU BAMWEREKA URUKUNDO RUDASANZWE❤️DORE UDUKORYO",
+  "executiveSummary": "JUNO AKOZE AMATEKA I HUYE🔥ABANTU BOSE BAGIYE MU BICU BAMWEREKA URUKUNDO RUDASANZWE❤️DORE UDUKORYO InyaRwanda",
+  "summary": "JUNO AKOZE AMATEKA I HUYE🔥ABANTU BOSE BAGIYE MU BICU BAMWEREKA URUKUNDO RUDASANZWE❤️DORE UDUKORYO InyaRwanda",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Relief Software",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-20",
+  "detectedAt": "2026-12-21T05:55:24Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNZUpndk80WWZBRDNtOVgzSS1sWGNUaVBKbmM2bzZKSXVxT3dIQi0yV21jOEEyNXNneXQtM3JUS21mZ24yZUpnX3M5TVNLQWltRTRZYmlVbzJHZjZNTkxobXhqQjItaXZpeEJ4Q3d0eU1QdWtjLWluLThRWjJWb0ZBLW12UmJYeWx1MjlTZUdBVFY1aVhtSm9RNDJkSV9ibHBJaVBpbWJDQ0t1MUdQWFVla3NUSG5GSE53bWlyT0Y3aGFmRmtiNmNLVXpCZzZmWV9leWd1U0R6SWswQjhnUUdQUnlmUzVKVWlad280OUJ3?oc=5",
+  "title": "Sélection caviste. Villa Tempora : Porphyre 2022, quand la roche volcanique donne du relief au Grenache",
+  "executiveSummary": "Sélection caviste. Villa Tempora : Porphyre 2022, quand la roche volcanique donne du relief au Grenache Actu.fr",
+  "summary": "Sélection caviste. Villa Tempora : Porphyre 2022, quand la roche volcanique donne du relief au Grenache Actu.fr",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
   "company": "Motiv",
   "studio": "IMAGINATION MACHINE 2",
   "publishedAt": "2026-12-20",
@@ -540,6 +612,42 @@
   "keywords": []
  },
  {
+  "company": "idylle",
+  "studio": "QUATTROCENTO",
+  "publishedAt": "2026-12-16",
+  "detectedAt": "2026-12-21T05:55:24Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU1hHT1lqRTdXOFEwVHpWZzR0WHFFTV83UUdJWTR2UGRWbWd4TXk5OWpKc0FUUlZ3SzF3N1oyamIteEl2TGNWY2NKeUwtQkhsRWJUb3JROGFnc1hFV0swaFR3bHZlZWJNRmtsRWpxNU1ianVyaUUxNXRZVHJOZ1RMTjBzdzNwWW1CWWJsYmEwOVpDQnZBZndEUUJpSWttRHliMVRHOXhnRm9sUzBGZXJGTG5R?oc=5",
+  "title": "Arrivée du Quinté+ du mercredi 16 décembre : Idylle Express est de retour au top !",
+  "executiveSummary": "Arrivée du Quinté+ du mercredi 16 décembre : Idylle Express est de retour au top ! Equidia",
+  "summary": "Arrivée du Quinté+ du mercredi 16 décembre : Idylle Express est de retour au top ! Equidia",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "idylle",
+  "studio": "QUATTROCENTO",
+  "publishedAt": "2026-12-16",
+  "detectedAt": "2026-12-21T05:55:24Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9HT0pyX1lvbm5sdXF6d01DYUczeTJXME03dk5pQk41OVNySUFYZ2NjWXJHX1pzMXV6M05MenZFS3RFd0dOb0hNU2kzeUtWTnJyelpxd2NjZkJTZGlXcTBSVldEUkhqZw?oc=5",
+  "title": "IDYLLE EXPRESS",
+  "executiveSummary": "IDYLLE EXPRESS Turfomania",
+  "summary": "IDYLLE EXPRESS Turfomania",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
   "company": "Vitesse (ex. Niagara)",
   "studio": "OSS VENTURES",
   "publishedAt": "2026-12-16",
@@ -1002,6 +1110,42 @@
   "title": "L'IA obtient plus de 32.000 correspondances de visages de victimes de l'Holocauste",
   "executiveSummary": "L'IA obtient plus de 32.000 correspondances de visages de victimes de l'Holocauste Foro3D",
   "summary": "L'IA obtient plus de 32.000 correspondances de visages de victimes de l'Holocauste Foro3D",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Vitesse (ex. Niagara)",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-15",
+  "detectedAt": "2026-12-21T05:55:24Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQU1iS3ZfSGdIQ2RFb2U1Nm9zdUpDNzhmenZIOEM0ZGRncHFxZ2ZNVEhoaTVMUXFVWVhHWGNIS2tUTlQtS3dDVHFGT2ppN0ZuQVFId0pNd1c5RG5LTlc1TVlyX1p4Qkp4YWhZVWtZbWR4cjA3LW5nbVBCMUV2VDFaSjdVTDByeEt6OFU0T3hFQ2V3WGEy?oc=5",
+  "title": "Bucknell Bison - Niagara Purple Eagles scores en direct, face-à-face et compositions",
+  "executiveSummary": "Bucknell Bison - Niagara Purple Eagles scores en direct, face-à-face et compositions Sofascore",
+  "summary": "Bucknell Bison - Niagara Purple Eagles scores en direct, face-à-face et compositions Sofascore",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Relief Software",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-15",
+  "detectedAt": "2026-12-21T05:55:24Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55NkUwdVJSY0MwMjV3VXg3TjJpNjU4X3MtZWdJcXU2TW5QRDU3NUU0Q3ZHemZJQzhHTTVKOXQtRzQ3ZGtJWEhVSDhqZjZSeE8tbmE4WA?oc=5",
+  "title": "D’un relief à l’autre : la gravure sur bois comme traduction de la ...",
+  "executiveSummary": "D’un relief à l’autre : la gravure sur bois comme traduction de la ... OpenEdition Journals",
+  "summary": "D’un relief à l’autre : la gravure sur bois comme traduction de la ... OpenEdition Journals",
   "categories": [
    "Corporate"
   ],
@@ -2686,6 +2830,24 @@
   "keywords": []
  },
  {
+  "company": "Relief Software",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-10",
+  "detectedAt": "2026-12-21T05:55:24Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPR25Jdm9WZ0tBUGhGMmw2NUNLZFNKSWZPMmoxdEhlS0wzNnJnT0ViU0JJM1ctT1RIZzZtMVB0NnM2NjNjOXQxUUxNN1FQdnE2amlQbGF2aWRHd3FneWwyZ0pfVEYydE0wbjhwZVJGTGhuZDNDOEJOWmUyS1FzNVExU0JzOGFaeFN1cUtTLTlrT2NGRWVYRFJTWXhJal9BU1BCd05Oa1hxdmFGSmdfLXNHSHJiS1NxY0hhUnM3MWM0REVRSG1QQVFGUlVDcDZCQnNnWlV4QlF5dVY3S2l4N3FkNDh3?oc=5",
+  "title": "Intégration économique en Afrique: la vision du Maroc mise en relief à la 4e AG de CoSPAL à Monrovia",
+  "executiveSummary": "Intégration économique en Afrique: la vision du Maroc mise en relief à la 4e AG de CoSPAL à Monrovia MAP Express",
+  "summary": "Intégration économique en Afrique: la vision du Maroc mise en relief à la 4e AG de CoSPAL à Monrovia MAP Express",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
   "company": "La Ruche",
   "studio": "OSS VENTURES",
   "publishedAt": "2026-12-10",
@@ -3108,6 +3270,24 @@
    "formation",
    "contenu de marque"
   ]
+ },
+ {
+  "company": "idylle",
+  "studio": "QUATTROCENTO",
+  "publishedAt": "2026-12-09",
+  "detectedAt": "2026-12-21T05:55:24Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVnFTUjZLMWdlVERLcUtLbE10OFY2TGRyRnFTVnZ1UU91WXRQYkNuSmUyNFFTRzc3RXFVRmJxb01mNk9DRWRmQS1QQWVhZVY2dFZhMHRXOEg3RjZzTUpJRFhKYUNhdkZjblFkUktZaFhLZllmS29XX2VsaUlCNVpjZ2NiVHlXOVE?oc=5",
+  "title": "Brésil: déjà la fin de l’idylle entre Ziyech et Botafogo?",
+  "executiveSummary": "Brésil: déjà la fin de l’idylle entre Ziyech et Botafogo? H24info",
+  "summary": "Brésil: déjà la fin de l’idylle entre Ziyech et Botafogo? H24info",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
  },
  {
   "company": "Relief Software",
@@ -3770,6 +3950,60 @@
    "durabilité",
    "fermes"
   ]
+ },
+ {
+  "company": "Vitesse (ex. Niagara)",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-07",
+  "detectedAt": "2026-12-21T05:55:24Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTTd5YWViTHNrMHQxbkZBakhvVHp0QXN6MWFmeU1SMjNMSV9vRC1NdEc0QmhYMkF4R18xWW9WR05rblN4eU5nR1JhWEtYOGlfbWc0VmN5V2JZcEE5UEFUWXFrMWdHMm5vWk1vSEJ1ZmtxSUFvUEtxLUNUTHNtcGJzNXJRY2dkc01sVWw1Y1BVVnV6QTJSZWNobHUyMGVRekd0T0c0V1Y3UEt1ZllHaGVrckxMclhRMnV3eExVRm0tdE96WV93em5YdQ?oc=5",
+  "title": "NIAGARA ACCUEILLERA LES TOUT PREMIERS CHAMPIONNATS NATIONAUX DES CLUBS U14 DE CANADA BASKETBALL",
+  "executiveSummary": "NIAGARA ACCUEILLERA LES TOUT PREMIERS CHAMPIONNATS NATIONAUX DES CLUBS U14 DE CANADA BASKETBALL Canada Basketball",
+  "summary": "NIAGARA ACCUEILLERA LES TOUT PREMIERS CHAMPIONNATS NATIONAUX DES CLUBS U14 DE CANADA BASKETBALL Canada Basketball",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Relief Software",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-07",
+  "detectedAt": "2026-12-21T05:55:24Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNM1BtSFRweXpILXp2WVNWYWxXenZMM0VScHhXeWxzNTItTktsLWZMeXM3STJvdk5EUnlqelpDY0xVbjZfcG55VWhUUHU0N3M2UURvT2FGckkxVWxYQThvQms2cWZhemFuaWxzaG1wdl9XWFk3UENCeVRvRFJBWXhLTXpBYjJ2WHF4ZDZaaGI3bDkxWkQwM2FCRGZLSW93TXl2dTh5SXlMSGZycDk1N09kLXIzRnZDa0VtM0Z2RDdJZHZqMFYzZmRsZkQ4QVFQdnhnS1c5WGFxdw?oc=5",
+  "title": "Relief, vol. 20-2 (2026) : La célébrité littéraire : injonctions, dispositifs, négociations, XXe-XXIe s. (dir. Marceau Levin, Jérôme Meizoz)",
+  "executiveSummary": "Relief, vol. 20-2 (2026) : La célébrité littéraire : injonctions, dispositifs, négociations, XXe-XXIe s. (dir. Marceau Levin, Jérôme Meizoz) Fabula, la recherche en littérature",
+  "summary": "Relief, vol. 20-2 (2026) : La célébrité littéraire : injonctions, dispositifs, négociations, XXe-XXIe s. (dir. Marceau Levin, Jérôme Meizoz) Fabula, la recherche en littérature",
+  "categories": [
+   "Corporate"
+  ],
+  "keyPoints": [],
+  "keywords": []
+ },
+ {
+  "company": "Relief Software",
+  "studio": "OSS VENTURES",
+  "publishedAt": "2026-12-07",
+  "detectedAt": "2026-12-21T05:55:24Z",
+  "highPriority": false,
+  "importance": 30,
+  "sourceType": "Presse",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWWZ4azI2WkJnT2FlYzg3UW9vNXRmSnV0RWotSWx5Zm4xUU9PdlRPMlZra244YTZqemJxSnR1WXVfdmIzUVA1UlhnUWdtTjdRclBMbU52dUg3dzJ5d1lNWUh6bmxDbmJ4ZVR4dDdWejNhQTdhTGFkek9ENVl0WVppdkJCMTN1NEFzbXYta2NkNkd6LUgtRkJDUXhicnl6dlk?oc=5",
+  "title": "MÉTÉO : DU SOLEIL SUR L’OUEST, DES AVERSES SUR LE RELIEF ET LES ÎLES",
+  "executiveSummary": "MÉTÉO : DU SOLEIL SUR L’OUEST, DES AVERSES SUR LE RELIEF ET LES ÎLES NoumeaPost",
+  "summary": "MÉTÉO : DU SOLEIL SUR L’OUEST, DES AVERSES SUR LE RELIEF ET LES ÎLES NoumeaPost",
+  "categories": [
+   "ESG"
+  ],
+  "keyPoints": [],
+  "keywords": []
  },
  {
   "company": "La Ruche",
