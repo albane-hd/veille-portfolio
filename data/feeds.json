@@ -1,492 +1,500 @@
 {
  "https://quattrocento.fr/": {
   "feeds": [],
-  "checked": "2026-12-20T05:31:13.969083+00:00"
+  "checked": "2026-12-27T05:40:31.641744+00:00"
  },
  "https://www.alveolelab.com/": {
   "feeds": [
    "https://www.alveolelab.com/feed"
   ],
-  "checked": "2026-12-20T05:31:17.992729+00:00"
+  "checked": "2026-12-27T05:40:35.794155+00:00"
  },
  "https://www.myriadelab.com/": {
   "feeds": [
    "https://www.myriadelab.com/feed/"
   ],
-  "checked": "2026-12-20T05:31:23.283391+00:00"
+  "checked": "2026-12-27T05:40:41.298734+00:00"
  },
  "https://idylle-labs.com/": {
   "feeds": [],
-  "checked": "2026-12-20T05:31:27.533988+00:00"
+  "checked": "2026-12-27T05:40:45.967037+00:00"
  },
  "https://www.mdstart.eu/": {
   "feeds": [],
-  "checked": "2026-12-20T05:31:35.022501+00:00"
+  "checked": "2026-12-27T05:40:54.579507+00:00"
  },
  "https://www.heptamed.com/": {
   "feeds": [],
-  "checked": "2026-12-20T05:31:43.576032+00:00"
+  "checked": "2026-12-27T05:41:02.505339+00:00"
  },
  "https://precardia.com/": {
   "feeds": [],
-  "checked": "2026-12-20T05:31:45.265909+00:00"
+  "checked": "2026-12-27T05:41:04.604219+00:00"
  },
  "https://www.safeheal.com/": {
   "feeds": [
    "https://www.safeheal.com/feed/"
   ],
-  "checked": "2026-12-20T05:31:46.799167+00:00"
+  "checked": "2026-12-27T05:41:06.067191+00:00"
  },
  "https://mayhealth.com/": {
   "feeds": [
    "https://mayhealth.com/feed"
   ],
-  "checked": "2026-12-20T05:31:49.004299+00:00"
+  "checked": "2026-12-27T05:41:08.603103+00:00"
  },
  "https://alacrite.fr/": {
   "feeds": [
    "https://alacrite.fr/feed/"
   ],
-  "checked": "2026-12-20T05:31:52.697109+00:00"
+  "checked": "2026-12-27T05:41:12.658893+00:00"
  },
  "https://customsbridge.fr/": {
   "feeds": [
    "https://customsbridge.fr/feed/"
   ],
-  "checked": "2026-12-20T05:31:58.180748+00:00"
+  "checked": "2026-12-27T05:41:18.107606+00:00"
  },
  "https://www.lota.cloud/": {
   "feeds": [],
-  "checked": "2026-12-20T05:32:03.919924+00:00"
+  "checked": "2026-12-27T05:41:24.705801+00:00"
  },
  "https://privamap.com/": {
-  "feeds": [],
-  "checked": "2026-12-20T05:33:20.342050+00:00"
+  "feeds": [
+   "https://privamap.com/feed/"
+  ],
+  "checked": "2026-12-27T05:41:27.418742+00:00"
  },
  "https://oversoc.com/": {
   "feeds": [],
-  "checked": "2026-12-20T05:33:22.298708+00:00"
+  "checked": "2026-12-27T05:41:30.734156+00:00"
  },
  "https://trusteat.fr/": {
   "feeds": [],
-  "checked": "2026-12-20T05:33:26.091203+00:00"
+  "checked": "2026-12-27T05:41:35.280113+00:00"
  },
  "https://whispeak.io/": {
   "feeds": [
    "https://whispeak.io/feed/"
   ],
-  "checked": "2026-12-20T05:33:28.213443+00:00"
+  "checked": "2026-12-27T05:41:37.292684+00:00"
  },
  "https://eunomart.com/": {
   "feeds": [],
-  "checked": "2026-12-20T05:33:34.775148+00:00"
+  "checked": "2026-12-27T05:41:44.867723+00:00"
  },
  "https://viziosense.com/": {
   "feeds": [
    "https://www.viziosense.com/blog-feed.xml"
   ],
-  "checked": "2026-12-20T05:33:36.613069+00:00"
+  "checked": "2026-12-27T05:41:46.694016+00:00"
  },
  "https://rfence.fr/": {
   "feeds": [],
-  "checked": "2026-12-20T05:33:43.058112+00:00"
+  "checked": "2026-12-27T05:41:52.580283+00:00"
  },
  "https://www.technofounders.com/": {
   "feeds": [],
-  "checked": "2026-12-20T05:33:50.959295+00:00"
+  "checked": "2026-12-27T05:41:59.955342+00:00"
  },
  "https://bioinspir.com/": {
   "feeds": [],
-  "checked": "2026-12-20T05:33:52.164030+00:00"
+  "checked": "2026-12-27T05:42:01.333177+00:00"
  },
  "https://www.cerbair.com/": {
   "feeds": [],
-  "checked": "2026-12-20T05:33:56.575916+00:00"
+  "checked": "2026-12-27T05:42:04.107818+00:00"
  },
  "https://digeiz.com/": {
   "feeds": [],
-  "checked": "2026-12-20T05:34:03.680209+00:00"
+  "checked": "2026-12-27T05:42:11.187475+00:00"
  },
  "https://lesfermesdebout.fr/": {
   "feeds": [],
-  "checked": "2026-12-20T05:34:08.589923+00:00"
+  "checked": "2026-12-27T05:42:16.050360+00:00"
  },
  "https://stimuli-technology.com/": {
   "feeds": [],
-  "checked": "2026-12-20T05:34:27.996378+00:00"
+  "checked": "2026-12-27T05:42:34.592980+00:00"
  },
  "https://uvboosting.com/": {
   "feeds": [
    "https://uvboosting.com/feed/"
   ],
-  "checked": "2026-12-20T05:34:32.242100+00:00"
+  "checked": "2026-12-27T05:42:40.801342+00:00"
  },
  "https://www.bliss-ecospray.com/": {
   "feeds": [],
-  "checked": "2026-12-20T05:34:37.404622+00:00"
+  "checked": "2026-12-27T05:42:47.966660+00:00"
  },
  "https://www.ion-x.space/": {
   "feeds": [
    "https://www.ion-x.space/feed"
   ],
-  "checked": "2026-12-20T05:34:46.240141+00:00"
+  "checked": "2026-12-27T05:42:56.392837+00:00"
  },
  "https://hiqute-diamond.com/": {
   "feeds": [],
-  "checked": "2026-12-20T05:34:55.751775+00:00"
+  "checked": "2026-12-27T05:43:04.868118+00:00"
  },
  "https://plasana-medical.com/": {
   "feeds": [],
-  "checked": "2026-12-20T05:35:02.347323+00:00"
+  "checked": "2026-12-27T05:43:10.615758+00:00"
  },
  "https://www.imagination-machine.com/": {
   "feeds": [
    "https://www.imagination-machine.com/feed"
   ],
-  "checked": "2026-12-20T05:35:06.782529+00:00"
+  "checked": "2026-12-27T05:43:13.887870+00:00"
  },
  "https://www.jho.fr/": {
   "feeds": [],
-  "checked": "2026-12-20T05:35:10.672592+00:00"
+  "checked": "2026-12-27T05:43:18.009362+00:00"
  },
  "https://www.smala.com/": {
   "feeds": [],
-  "checked": "2026-12-20T05:35:16.505015+00:00"
+  "checked": "2026-12-27T05:43:24.780529+00:00"
  },
  "https://uptogether.co/": {
   "feeds": [],
-  "checked": "2026-12-20T05:35:17.679724+00:00"
+  "checked": "2026-12-27T05:43:26.007668+00:00"
  },
  "https://www.vitemonmarche.fr/": {
   "feeds": [],
-  "checked": "2026-12-20T05:35:19.890327+00:00"
+  "checked": "2026-12-27T05:43:29.120710+00:00"
  },
  "https://beem.energy/": {
   "feeds": [],
-  "checked": "2026-12-20T05:35:24.698286+00:00"
+  "checked": "2026-12-27T05:43:35.714639+00:00"
  },
  "https://lesminimondes.fr/": {
-  "feeds": [],
-  "checked": "2026-12-20T05:35:28.434057+00:00"
+  "feeds": [
+   "https://lesminimondes.fr/feed"
+  ],
+  "checked": "2026-12-27T05:43:40.271410+00:00"
  },
  "https://bluecare-discovery.com/": {
   "feeds": [],
-  "checked": "2026-12-20T05:35:31.957598+00:00"
+  "checked": "2026-12-27T05:43:45.431712+00:00"
  },
  "https://prolong.co/": {
   "feeds": [
    "https://prolong.co/feed"
   ],
-  "checked": "2026-12-20T05:35:36.665683+00:00"
+  "checked": "2026-12-27T05:43:49.181700+00:00"
  },
  "https://imicrobes.eu/": {
   "feeds": [],
-  "checked": "2026-12-20T05:35:37.891108+00:00"
+  "checked": "2026-12-27T05:43:50.628583+00:00"
  },
  "https://cockpit-agriculture.com/": {
   "feeds": [],
-  "checked": "2026-12-20T05:35:41.195046+00:00"
+  "checked": "2026-12-27T05:43:54.165358+00:00"
  },
  "https://outgoing.fr/": {
   "feeds": [],
-  "checked": "2026-12-20T05:35:42.508581+00:00"
+  "checked": "2026-12-27T05:43:55.963410+00:00"
  },
  "https://www.bonairclub.fr/": {
   "feeds": [
    "https://www.bonairclub.fr/feed/"
   ],
-  "checked": "2026-12-20T05:35:45.335785+00:00"
+  "checked": "2026-12-27T05:43:58.698598+00:00"
  },
  "https://kompa.com/": {
   "feeds": [
    "https://kompa.com/feed"
   ],
-  "checked": "2026-12-20T05:35:49.285475+00:00"
+  "checked": "2026-12-27T05:44:02.718824+00:00"
  },
  "https://kanopee.io/": {
   "feeds": [],
-  "checked": "2026-12-20T05:35:59.676380+00:00"
+  "checked": "2026-12-27T05:44:13.728875+00:00"
  },
  "https://www.subclic.com/": {
   "feeds": [],
-  "checked": "2026-12-20T05:36:03.224348+00:00"
+  "checked": "2026-12-27T05:44:17.205947+00:00"
  },
  "https://www.conformitee.fr/": {
   "feeds": [
    "https://www.conformitee.fr/feed/"
   ],
-  "checked": "2026-12-20T05:36:05.394162+00:00"
+  "checked": "2026-12-27T05:44:19.345726+00:00"
  },
  "https://lowit.fr/": {
   "feeds": [
    "https://lowit.fr/feed"
   ],
-  "checked": "2026-12-20T05:36:15.243546+00:00"
+  "checked": "2026-12-27T05:44:30.077443+00:00"
  },
  "https://keepeo.fr/": {
   "feeds": [
    "https://keepeo.fr/feed"
   ],
-  "checked": "2026-12-20T05:36:22.128399+00:00"
+  "checked": "2026-12-27T05:44:37.059056+00:00"
  },
  "https://cygogn.com/": {
   "feeds": [],
-  "checked": "2026-12-20T05:36:32.097799+00:00"
+  "checked": "2026-12-27T05:44:44.344030+00:00"
  },
  "https://nexxio.fr/": {
   "feeds": [],
-  "checked": "2026-12-20T05:36:42.138845+00:00"
+  "checked": "2026-12-27T05:44:54.528181+00:00"
  },
  "https://blic.io/": {
   "feeds": [
    "https://blic.io/feed"
   ],
-  "checked": "2026-12-20T05:36:43.490510+00:00"
+  "checked": "2026-12-27T05:44:55.984131+00:00"
  },
  "https://www.thefaircost.com/": {
   "feeds": [],
-  "checked": "2026-12-20T05:36:49.992365+00:00"
+  "checked": "2026-12-27T05:45:03.044204+00:00"
  },
  "https://locallyteams.com/": {
   "feeds": [],
-  "checked": "2026-12-20T05:36:58.669028+00:00"
+  "checked": "2026-12-27T05:45:10.830041+00:00"
  },
  "https://www.zen-modular.com/": {
   "feeds": [],
-  "checked": "2026-12-20T05:37:01.936707+00:00"
+  "checked": "2026-12-27T05:45:13.875128+00:00"
  },
  "https://efficap-energie.fr/": {
   "feeds": [],
-  "checked": "2026-12-20T05:38:08.605682+00:00"
+  "checked": "2026-12-27T05:46:16.183912+00:00"
  },
  "https://aequos.fr/": {
   "feeds": [
    "https://www.aequos.fr/feed/"
   ],
-  "checked": "2026-12-20T05:38:15.176718+00:00"
+  "checked": "2026-12-27T05:46:20.451632+00:00"
  },
  "https://enso.work/": {
   "feeds": [],
-  "checked": "2026-12-20T05:38:19.111023+00:00"
+  "checked": "2026-12-27T05:46:25.195679+00:00"
  },
  "https://kardino.fr/": {
   "feeds": [],
-  "checked": "2026-12-20T05:38:32.627758+00:00"
+  "checked": "2026-12-27T05:46:39.995144+00:00"
  },
  "https://seventee.io/": {
   "feeds": [],
-  "checked": "2026-12-20T05:38:38.252427+00:00"
+  "checked": "2026-12-27T05:46:47.050924+00:00"
  },
  "https://mybunqr.com/": {
   "feeds": [
    "https://mybunqr.com/feed/"
   ],
-  "checked": "2026-12-20T05:38:40.806049+00:00"
+  "checked": "2026-12-27T05:46:49.431922+00:00"
  },
  "https://skribe.ai/": {
   "feeds": [],
-  "checked": "2026-12-20T05:38:44.771866+00:00"
+  "checked": "2026-12-27T05:46:53.004489+00:00"
  },
  "https://www.4elements.studio/": {
   "feeds": [],
-  "checked": "2026-12-20T05:38:50.122613+00:00"
+  "checked": "2026-12-27T05:46:58.934660+00:00"
  },
  "https://bluefins.eu/": {
   "feeds": [],
-  "checked": "2026-12-20T05:38:51.348843+00:00"
+  "checked": "2026-12-27T05:47:00.409698+00:00"
  },
  "https://cedrus.solutions/": {
   "feeds": [],
-  "checked": "2026-12-20T05:38:55.673000+00:00"
+  "checked": "2026-12-27T05:47:05.741904+00:00"
  },
  "https://www.netcarbon.fr/": {
   "feeds": [],
-  "checked": "2026-12-20T05:38:57.511532+00:00"
+  "checked": "2026-12-27T05:47:08.113349+00:00"
  },
  "https://www.calico2.com/": {
   "feeds": [],
-  "checked": "2026-12-20T05:39:00.861548+00:00"
+  "checked": "2026-12-27T05:47:11.441807+00:00"
  },
  "https://agrilifestudio.com/": {
   "feeds": [
    "https://agrilifestudio.com/feed/"
   ],
-  "checked": "2026-12-20T05:39:05.710850+00:00"
+  "checked": "2026-12-27T05:47:16.438152+00:00"
  },
  "https://seegenio.com/": {
   "feeds": [
    "https://seegenio.com/feed/"
   ],
-  "checked": "2026-12-20T05:39:11.065828+00:00"
+  "checked": "2026-12-27T05:47:21.976040+00:00"
  },
  "https://www.generalinception.com/": {
   "feeds": [
    "https://www.generalinception.com/blog-feed.xml"
   ],
-  "checked": "2026-12-20T05:39:15.089279+00:00"
+  "checked": "2026-12-27T05:47:26.099621+00:00"
  },
  "https://abberior-instruments.com/abbelight/": {
   "feeds": [
    "https://abberior-instruments.com/feed"
   ],
-  "checked": "2026-12-20T05:39:21.436376+00:00"
+  "checked": "2026-12-27T05:47:32.045229+00:00"
  },
  "https://pharmacelera.com/": {
   "feeds": [
    "https://pharmacelera.com/feed/",
    "https://pharmacelera.com/home/feed/"
   ],
-  "checked": "2026-12-20T05:39:26.761639+00:00"
+  "checked": "2026-12-27T05:47:36.815778+00:00"
  },
  "https://www.taviratx.com/": {
   "feeds": [
    "https://www.taviratx.com/blog-feed.xml"
   ],
-  "checked": "2026-12-20T05:39:31.592841+00:00"
+  "checked": "2026-12-27T05:47:41.338956+00:00"
  },
  "https://biocellis.com/": {
   "feeds": [
    "https://biocellis.com/feed/"
   ],
-  "checked": "2026-12-20T05:39:32.995179+00:00"
+  "checked": "2026-12-27T05:47:42.862549+00:00"
  },
  "https://ennovatetx.com/": {
   "feeds": [],
-  "checked": "2026-12-20T05:39:36.555947+00:00"
+  "checked": "2026-12-27T05:47:46.305384+00:00"
  },
  "https://www.enablemedicine.com/": {
   "feeds": [],
-  "checked": "2026-12-20T05:39:39.777253+00:00"
+  "checked": "2026-12-27T05:47:49.446712+00:00"
  },
  "https://www.oss.ventures/": {
   "feeds": [],
-  "checked": "2026-12-20T05:39:43.669066+00:00"
+  "checked": "2026-12-27T05:47:53.883322+00:00"
  },
  "https://automi.ai/": {
   "feeds": [],
-  "checked": "2026-12-20T05:39:45.278548+00:00"
+  "checked": "2026-12-27T05:47:55.643909+00:00"
  },
  "https://bonx.com/": {
   "feeds": [],
-  "checked": "2026-12-20T05:39:49.911624+00:00"
+  "checked": "2026-12-27T05:48:00.136106+00:00"
  },
  "https://www.cognyx.io/": {
   "feeds": [],
-  "checked": "2026-12-20T05:39:54.495278+00:00"
+  "checked": "2026-12-27T05:48:03.299355+00:00"
  },
  "https://cybeletech.com/": {
   "feeds": [
    "https://cybeletech.com/feed/"
   ],
-  "checked": "2026-12-20T05:39:55.871229+00:00"
+  "checked": "2026-12-27T05:48:04.642333+00:00"
  },
  "https://www.fabriq.tech/": {
   "feeds": [
    "https://www.fabriq.tech/feed"
   ],
-  "checked": "2026-12-20T05:40:02.260723+00:00"
+  "checked": "2026-12-27T05:48:06.223341+00:00"
  },
  "https://www.juno.tech/": {
   "feeds": [],
-  "checked": "2026-12-20T05:40:04.173008+00:00"
+  "checked": "2026-12-27T05:48:08.489689+00:00"
  },
  "https://www.kraaft.co/": {
   "feeds": [],
-  "checked": "2026-12-20T05:40:08.483256+00:00"
+  "checked": "2026-12-27T05:48:12.291158+00:00"
  },
  "https://merca.team/": {
   "feeds": [
    "https://merca.team/feed"
   ],
-  "checked": "2026-12-20T05:40:15.799154+00:00"
+  "checked": "2026-12-27T05:48:19.257538+00:00"
  },
  "https://www.oplit.com/": {
   "feeds": [],
-  "checked": "2026-12-20T05:40:25.051360+00:00"
+  "checked": "2026-12-27T05:48:28.710629+00:00"
  },
  "https://cinqo.fr/": {
   "feeds": [],
-  "checked": "2026-12-20T05:40:27.084291+00:00"
+  "checked": "2026-12-27T05:48:30.855674+00:00"
  },
  "https://www.relief-app.com/": {
   "feeds": [],
-  "checked": "2026-12-20T05:40:29.643013+00:00"
+  "checked": "2026-12-27T05:48:33.387909+00:00"
  },
  "https://www.flowlity.com/": {
   "feeds": [],
-  "checked": "2026-12-20T05:40:32.343276+00:00"
+  "checked": "2026-12-27T05:48:38.406564+00:00"
  },
  "https://parsio.io/": {
   "feeds": [],
-  "checked": "2026-12-20T05:40:36.834945+00:00"
+  "checked": "2026-12-27T05:48:42.973991+00:00"
  },
  "https://www.vela.ai/": {
   "feeds": [],
-  "checked": "2026-12-20T05:40:39.776947+00:00"
+  "checked": "2026-12-27T05:48:45.720577+00:00"
  },
  "https://cygo-entrepreneurs.com/": {
   "feeds": [],
-  "checked": "2026-12-20T05:40:44.044871+00:00"
+  "checked": "2026-12-27T05:48:50.840152+00:00"
  },
  "https://www.m2.care/": {
   "feeds": [
    "https://www.m2.care/feed/"
   ],
-  "checked": "2026-12-20T05:40:48.979975+00:00"
+  "checked": "2026-12-27T05:48:56.451121+00:00"
  },
  "https://therasonic.com/": {
   "feeds": [
    "https://therasonic.com/feed"
   ],
-  "checked": "2026-12-20T05:40:59.812777+00:00"
+  "checked": "2026-12-27T05:49:07.285934+00:00"
  },
  "https://www.previa-medical.com/": {
   "feeds": [
    "https://www.previa-medical.com/feed/"
   ],
-  "checked": "2026-12-20T05:41:04.819177+00:00"
+  "checked": "2026-12-27T05:49:11.884630+00:00"
  },
  "https://rhovica.com/": {
   "feeds": [
    "https://rhovica.com/feed/"
   ],
-  "checked": "2026-12-20T05:41:07.014215+00:00"
+  "checked": "2026-12-27T05:49:13.872252+00:00"
  },
  "https://maculaser.com/": {
   "feeds": [
    "https://maculaser.com/feed/"
   ],
-  "checked": "2026-12-20T05:41:09.838094+00:00"
+  "checked": "2026-12-27T05:49:16.770582+00:00"
  },
  "https://argobio.com/": {
   "feeds": [],
-  "checked": "2026-12-20T05:42:28.245159+00:00"
+  "checked": "2026-12-27T05:49:28.278367+00:00"
  },
  "https://crucible-tx.com/": {
-  "feeds": [],
-  "checked": "2026-12-20T05:42:33.908452+00:00"
+  "feeds": [
+   "https://crucible-tx.com/feed/"
+  ],
+  "checked": "2026-12-27T05:49:37.580110+00:00"
  },
  "https://www.enodiatx.com/": {
   "feeds": [
    "https://www.enodiatx.com/feed/"
   ],
-  "checked": "2026-12-20T05:42:37.708300+00:00"
+  "checked": "2026-12-27T05:49:43.472533+00:00"
  },
  "https://www.invernatx.com/": {
   "feeds": [
    "https://www.invernatx.com/feed/",
    "https://www.invernatx.com/sample-page/feed/"
   ],
-  "checked": "2026-12-20T05:42:41.366426+00:00"
+  "checked": "2026-12-27T05:49:46.770348+00:00"
  },
  "https://www.thesianbio.com/": {
   "feeds": [
    "https://www.thesianbio.com/feed/"
   ],
-  "checked": "2026-12-20T05:42:46.125019+00:00"
+  "checked": "2026-12-27T05:49:51.582340+00:00"
  },
  "https://elkedonia.com/": {
-  "feeds": [],
-  "checked": "2026-12-20T05:44:03.314229+00:00"
+  "feeds": [
+   "https://elkedonia.com/feed/"
+  ],
+  "checked": "2026-12-27T05:49:56.290994+00:00"
  }
 }
